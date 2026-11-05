@@ -1,0 +1,202 @@
+filter parent ffff: protocol ip pref 10 u32 chain 0 
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800: ht divisor 1 
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::800 order 2048 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86401/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007581/0000ffff at 20
+	action order 1:  police 0x65 rate 64Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 2 bind 2  installed 214 sec used 6 sec firstused 172 sec
+	Action statistics:
+	Sent 39281 bytes 367 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::801 order 2049 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86401/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007582/0000ffff at 20
+	action order 1:  police 0x65 rate 64Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 2 bind 2  installed 214 sec used 6 sec firstused 172 sec
+	Action statistics:
+	Sent 39281 bytes 367 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::802 order 2050 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86401/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007585/0000ffff at 20
+	action order 1:  police 0x66 rate 32Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 1 bind 1  installed 214 sec used 9 sec firstused 171 sec
+	Action statistics:
+	Sent 5393 bytes 67 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::803 order 2051 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86401/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007583/0000ffff at 20
+	action order 1:  police 0x67 rate 48Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 1 bind 1  installed 214 sec used 0 sec firstused 172 sec
+	Action statistics:
+	Sent 1181572 bytes 7124 pkt (dropped 2711, overlimits 2711 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::804 order 2052 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86401/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007584/0000ffff at 20
+	action order 1:  police 0x68 rate 16Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 1 bind 1  installed 214 sec used 214 sec
+	Action statistics:
+	Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::805 order 2053 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86402/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007581/0000ffff at 20
+	action order 1:  police 0x69 rate 64Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 2 bind 2  installed 214 sec used 7 sec firstused 172 sec
+	Action statistics:
+	Sent 42343 bytes 393 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::806 order 2054 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86402/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007582/0000ffff at 20
+	action order 1:  police 0x69 rate 64Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 2 bind 2  installed 214 sec used 7 sec firstused 172 sec
+	Action statistics:
+	Sent 42343 bytes 393 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::807 order 2055 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86402/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007585/0000ffff at 20
+	action order 1:  police 0x6a rate 32Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 1 bind 1  installed 214 sec used 5 sec firstused 157 sec
+	Action statistics:
+	Sent 8034 bytes 100 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::808 order 2056 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86402/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007583/0000ffff at 20
+	action order 1:  police 0x6b rate 48Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 1 bind 1  installed 214 sec used 6 sec firstused 172 sec
+	Action statistics:
+	Sent 269516 bytes 2613 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::809 order 2057 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86402/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007584/0000ffff at 20
+	action order 1:  police 0x6c rate 16Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 1 bind 1  installed 214 sec used 214 sec
+	Action statistics:
+	Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::80a order 2058 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86403/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007581/0000ffff at 20
+	action order 1:  police 0x6d rate 64Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 2 bind 2  installed 214 sec used 7 sec firstused 172 sec
+	Action statistics:
+	Sent 35568 bytes 329 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::80b order 2059 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86403/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007582/0000ffff at 20
+	action order 1:  police 0x6d rate 64Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 2 bind 2  installed 214 sec used 7 sec firstused 172 sec
+	Action statistics:
+	Sent 35568 bytes 329 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::80c order 2060 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86403/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007585/0000ffff at 20
+	action order 1:  police 0x6e rate 32Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 1 bind 1  installed 214 sec used 30 sec firstused 166 sec
+	Action statistics:
+	Sent 6807 bytes 83 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::80d order 2061 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86403/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007583/0000ffff at 20
+	action order 1:  police 0x6f rate 48Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 1 bind 1  installed 214 sec used 6 sec firstused 172 sec
+	Action statistics:
+	Sent 256992 bytes 2504 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::80e order 2062 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86403/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007584/0000ffff at 20
+	action order 1:  police 0x70 rate 16Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 1 bind 1  installed 214 sec used 214 sec
+	Action statistics:
+	Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::80f order 2063 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86404/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007581/0000ffff at 20
+	action order 1:  police 0x71 rate 64Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 2 bind 2  installed 214 sec used 8 sec firstused 172 sec
+	Action statistics:
+	Sent 34532 bytes 320 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::810 order 2064 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86404/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007582/0000ffff at 20
+	action order 1:  police 0x71 rate 64Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 2 bind 2  installed 214 sec used 8 sec firstused 172 sec
+	Action statistics:
+	Sent 34532 bytes 320 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::811 order 2065 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86404/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007585/0000ffff at 20
+	action order 1:  police 0x72 rate 32Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 1 bind 1  installed 214 sec used 8 sec firstused 157 sec
+	Action statistics:
+	Sent 9691 bytes 120 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::812 order 2066 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86404/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007583/0000ffff at 20
+	action order 1:  police 0x73 rate 48Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 1 bind 1  installed 214 sec used 6 sec firstused 172 sec
+	Action statistics:
+	Sent 253874 bytes 2454 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent ffff: protocol ip pref 10 u32 chain 0 fh 800::813 order 2067 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match c0a86404/ffffffff at 12
+  match 00060000/00ff0000 at 8
+  match 00007584/0000ffff at 20
+	action order 1:  police 0x74 rate 16Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	ref 1 bind 1  installed 214 sec used 214 sec
+	Action statistics:
+	Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+

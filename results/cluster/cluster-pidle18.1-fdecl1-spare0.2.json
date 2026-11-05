@@ -1,0 +1,127 @@
+{
+ "params": {
+  "DT": 10,
+  "RHO": 0.6,
+  "C": 16,
+  "HOLD": 300,
+  "SPARE": 0.2,
+  "LEADM": 60,
+  "PIDLE": 18.1,
+  "PCORE": 4.72,
+  "INST": 250,
+  "TEN": 4,
+  "FDECL": 1
+ },
+ "rows": [
+  {
+   "policy": "B1",
+   "seed": 1,
+   "wake": 60,
+   "node_h": 1632,
+   "kwh": 30.853397632890257,
+   "short_core_s": 0,
+   "short_min": 0,
+   "peak_nodes": 68,
+   "reserved_core_h": 25999.999999998337
+  },
+  {
+   "policy": "B1",
+   "seed": 2,
+   "wake": 60,
+   "node_h": 1632,
+   "kwh": 30.855448591210248,
+   "short_core_s": 0,
+   "short_min": 0,
+   "peak_nodes": 68,
+   "reserved_core_h": 25999.999999998337
+  },
+  {
+   "policy": "B3",
+   "seed": 1,
+   "wake": 60,
+   "node_h": 456,
+   "kwh": 9.567797632890562,
+   "short_core_s": 0,
+   "short_min": 0,
+   "peak_nodes": 19,
+   "reserved_core_h": 6000.3042265016675
+  },
+  {
+   "policy": "B3",
+   "seed": 2,
+   "wake": 60,
+   "node_h": 456,
+   "kwh": 9.569848591210526,
+   "short_core_s": 0,
+   "short_min": 0,
+   "peak_nodes": 19,
+   "reserved_core_h": 6000.273751362166
+  },
+  {
+   "policy": "P",
+   "seed": 1,
+   "wake": 60,
+   "node_h": 456,
+   "kwh": 9.567797632890562,
+   "short_core_s": 0,
+   "short_min": 0,
+   "peak_nodes": 19,
+   "reserved_core_h": 6000.358849125196
+  },
+  {
+   "policy": "P",
+   "seed": 2,
+   "wake": 60,
+   "node_h": 456,
+   "kwh": 9.569848591210526,
+   "short_core_s": 0,
+   "short_min": 0,
+   "peak_nodes": 19,
+   "reserved_core_h": 6000.318726271133
+  },
+  {
+   "policy": "PD",
+   "seed": 1,
+   "wake": 60,
+   "node_h": 456,
+   "kwh": 9.567797632890562,
+   "short_core_s": 0,
+   "short_min": 0,
+   "peak_nodes": 19,
+   "reserved_core_h": 6000.304984628033
+  },
+  {
+   "policy": "PD",
+   "seed": 2,
+   "wake": 60,
+   "node_h": 456,
+   "kwh": 9.569848591210526,
+   "short_core_s": 0,
+   "short_min": 0,
+   "peak_nodes": 19,
+   "reserved_core_h": 6000.277221905968
+  },
+  {
+   "policy": "PK",
+   "seed": 1,
+   "wake": 60,
+   "node_h": 456,
+   "kwh": 9.567797632890562,
+   "short_core_s": 0,
+   "short_min": 0,
+   "peak_nodes": 19,
+   "reserved_core_h": 6000.3042265016675
+  },
+  {
+   "policy": "PK",
+   "seed": 2,
+   "wake": 60,
+   "node_h": 456,
+   "kwh": 9.569848591210526,
+   "short_core_s": 0,
+   "short_min": 0,
+   "peak_nodes": 19,
+   "reserved_core_h": 6000.274175064279
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "host": "192.168.250.1",
+ "c": 4,
+ "t": 10,
+ "result": {
+  "REG": {
+   "c": 4,
+   "n": 50684,
+   "fail": 0,
+   "perSec": 5068.4,
+   "p50": 0.51,
+   "p95": 1.186,
+   "cpu_ms_per_op": {
+    "mono": 0.158
+   },
+   "calls": {},
+   "notified": 0
+  },
+  "CIN_nosub": {
+   "c": 4,
+   "n": 55552,
+   "fail": 0,
+   "perSec": 5555.2,
+   "p50": 0.473,
+   "p95": 1.093,
+   "cpu_ms_per_op": {
+    "mono": 0.177
+   },
+   "calls": {},
+   "notified": 0
+  },
+  "RET": {
+   "c": 4,
+   "n": 67881,
+   "fail": 0,
+   "perSec": 6788.1,
+   "p50": 0.414,
+   "p95": 0.857,
+   "cpu_ms_per_op": {
+    "mono": 0.1111
+   },
+   "calls": {},
+   "notified": 0
+  },
+  "DIS": {
+   "c": 4,
+   "n": 69280,
+   "fail": 0,
+   "perSec": 6928,
+   "p50": 0.41,
+   "p95": 0.85,
+   "cpu_ms_per_op": {
+    "mono": 0.1133
+   },
+   "calls": {},
+   "notified": 0
+  },
+  "CIN": {
+   "c": 4,
+   "n": 14652,
+   "fail": 0,
+   "perSec": 1465.2,
+   "p50": 1.865,
+   "p95": 7.11,
+   "cpu_ms_per_op": {
+    "mono": 0.684
+   },
+   "calls": {},
+   "notified": 14652
+  }
+ }
+}

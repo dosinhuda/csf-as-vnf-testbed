@@ -1,0 +1,104 @@
+07:09:58 BẮT ĐẦU
+REG {"c":1,"n":3024,"fail":0,"perSec":302.4,"p50":0.809,"p95":16.609,"cpu_ms_per_op":{"regsec":0.6658,"subnot":0.0078,"dmr":0.0214,"dmg":0.0079,"misc":0.0082},"calls":{},"notified":0}
+CIN_nosub {"c":1,"n":1785,"fail":0,"perSec":178.5,"p50":0.827,"p95":59.459,"cpu_ms_per_op":{"regsec":0.0057,"subnot":0.7759,"dmr":1.6855,"dmg":0.0342,"misc":0.0341},"calls":{"dmr:event->subnot":{"n":1785,"mean_ms":10.046}},"notified":0}
+RET {"c":1,"n":9386,"fail":0,"perSec":938.6,"p50":0.437,"p95":0.734,"cpu_ms_per_op":{"regsec":0.0025,"subnot":0.0012,"dmr":0.3224,"dmg":0.0012,"misc":0.0011},"calls":{"dmr:access->regsec":{"n":1,"mean_ms":19.362}},"notified":0}
+DIS {"c":1,"n":441,"fail":0,"perSec":44.1,"p50":1.869,"p95":96.879,"cpu_ms_per_op":{"regsec":0.0212,"subnot":0.0686,"dmr":0.5558,"dmg":0.0241,"misc":2.2704},"calls":{"misc:access->regsec":{"n":1,"mean_ms":313.677},"misc:query->dmr":{"n":441,"mean_ms":11.214}},"notified":0}
+CIN {"c":1,"n":2581,"fail":0,"perSec":258.1,"p50":0.707,"p95":18.267,"cpu_ms_per_op":{"regsec":0.0037,"subnot":1.4042,"dmr":1.2442,"dmg":0.0049,"misc":0.0039},"calls":{"dmr:access->regsec":{"n":1,"mean_ms":2.714},"dmr:event->subnot":{"n":2353,"mean_ms":1396.029}},"notified":2581}
+REG {"c":4,"n":3159,"fail":0,"perSec":315.9,"p50":2.268,"p95":84.614,"cpu_ms_per_op":{"regsec":0.6414,"subnot":0.0093,"dmr":0.0193,"dmg":0.0091,"misc":0.0105},"calls":{},"notified":0}
+CIN_nosub {"c":4,"n":2296,"fail":0,"perSec":229.6,"p50":2.507,"p95":91.296,"cpu_ms_per_op":{"regsec":0.0048,"subnot":0.6772,"dmr":1.3164,"dmg":0.0276,"misc":0.027},"calls":{"dmr:event->subnot":{"n":2296,"mean_ms":25.853}},"notified":0}
+RET {"c":4,"n":14317,"fail":0,"perSec":1431.7,"p50":0.815,"p95":1.984,"cpu_ms_per_op":{"regsec":0.0009,"subnot":0.0008,"dmr":0.2115,"dmg":0.0008,"misc":0.0008},"calls":{"dmr:access->regsec":{"n":4,"mean_ms":46.464}},"notified":0}
+DIS {"c":4,"n":504,"fail":0,"perSec":50.4,"p50":53.303,"p95":200.832,"cpu_ms_per_op":{"regsec":0.0246,"subnot":0.0177,"dmr":0.4754,"dmg":0.0213,"misc":2.0139},"calls":{"misc:access->regsec":{"n":4,"mean_ms":170.836},"misc:query->dmr":{"n":504,"mean_ms":37.014}},"notified":0}
+CIN {"c":4,"n":3514,"fail":0,"perSec":351.4,"p50":1.903,"p95":80.893,"cpu_ms_per_op":{"regsec":0.0039,"subnot":1.2311,"dmr":1.0301,"dmg":0.004,"misc":0.0039},"calls":{"dmr:access->regsec":{"n":4,"mean_ms":3.457},"dmr:event->subnot":{"n":2989,"mean_ms":2216.232}},"notified":3401}
+REG {"c":1,"n":15316,"fail":0,"perSec":1531.6,"p50":0.541,"p95":0.968,"cpu_ms_per_op":{"mono":0.3423},"calls":{},"notified":0}
+CIN_nosub {"c":1,"n":15848,"fail":0,"perSec":1584.8,"p50":0.545,"p95":0.835,"cpu_ms_per_op":{"mono":0.3833},"calls":{},"notified":0}
+RET {"c":1,"n":22579,"fail":0,"perSec":2257.9,"p50":0.397,"p95":0.553,"cpu_ms_per_op":{"mono":0.2139},"calls":{},"notified":0}
+DIS {"c":1,"n":21237,"fail":0,"perSec":2123.7,"p50":0.422,"p95":0.59,"cpu_ms_per_op":{"mono":0.2306},"calls":{},"notified":0}
+CIN {"c":1,"n":13942,"fail":0,"perSec":1394.2,"p50":0.5,"p95":0.953,"cpu_ms_per_op":{"mono":0.7175},"calls":{},"notified":13942}
+REG {"c":4,"n":50684,"fail":0,"perSec":5068.4,"p50":0.51,"p95":1.186,"cpu_ms_per_op":{"mono":0.158},"calls":{},"notified":0}
+CIN_nosub {"c":4,"n":55552,"fail":0,"perSec":5555.2,"p50":0.473,"p95":1.093,"cpu_ms_per_op":{"mono":0.177},"calls":{},"notified":0}
+RET {"c":4,"n":67881,"fail":0,"perSec":6788.1,"p50":0.414,"p95":0.857,"cpu_ms_per_op":{"mono":0.1111},"calls":{},"notified":0}
+DIS {"c":4,"n":69280,"fail":0,"perSec":6928,"p50":0.41,"p95":0.85,"cpu_ms_per_op":{"mono":0.1133},"calls":{},"notified":0}
+CIN {"c":4,"n":14652,"fail":0,"perSec":1465.2,"p50":1.865,"p95":7.11,"cpu_ms_per_op":{"mono":0.684},"calls":{},"notified":14652}
+CALIB DONE
+07:17:00 S1-B0-r1 MODE=mono FABRIC=off
+07:17:35 LỖI S1-B0-r1: 
+07:17:35 S1-B2-r1 MODE=split FABRIC=off
+07:19:20 S1-P-r1 MODE=split FABRIC=on
+07:21:03 S2-B0-r1 MODE=mono FABRIC=off
+07:22:46 S2-B2-r1 MODE=split FABRIC=off
+07:24:51 S2-P-r1 MODE=split FABRIC=on
+07:26:35 S3-B0-r1 MODE=mono FABRIC=off
+07:27:12 LỖI S3-B0-r1: 
+07:27:12 S3-B2-r1 MODE=split FABRIC=off
+07:29:53 S3-P-r1 MODE=split FABRIC=on
+07:32:32 S4-B0-r1 MODE=mono FABRIC=off
+07:34:17 S4-B2-r1 MODE=split FABRIC=off CTRL=1
+07:36:05 S4-P-r1 MODE=split FABRIC=on CTRL=1 UL_SCALE=30
+07:37:51 H2-mono-r1 MODE=mono FABRIC=off
+07:39:34 H2-split-r1 MODE=split FABRIC=off
+07:41:19 S1-B0-r2 MODE=mono FABRIC=off
+07:43:02 S1-B2-r2 MODE=split FABRIC=off
+07:44:47 S1-P-r2 MODE=split FABRIC=on
+07:46:31 S2-B0-r2 MODE=mono FABRIC=off
+07:48:14 S2-B2-r2 MODE=split FABRIC=off
+07:49:59 S2-P-r2 MODE=split FABRIC=on
+07:51:43 S3-B0-r2 MODE=mono FABRIC=off
+07:51:55 LỖI S4-B2-r1: ngưỡng chung 50 ms cho mọi CNF, chạy lại với ngưỡng theo SLO
+07:51:55 LỖI S4-P-r1: UL_SCALE không qua sudo, chạy lại
+07:54:20 S3-B2-r2 MODE=split FABRIC=off
+07:56:59 S3-P-r2 MODE=split FABRIC=on
+07:59:37 S4-B0-r2 MODE=mono FABRIC=off
+08:01:21 S4-B2-r2 MODE=split FABRIC=off CTRL=1
+08:03:08 S4-P-r2 MODE=split FABRIC=on CTRL=1 UL_SCALE=30
+08:04:55 H2-mono-r2 MODE=mono FABRIC=off
+08:06:39 H2-split-r2 MODE=split FABRIC=off
+08:08:23 S1-B0-r3 MODE=mono FABRIC=off
+08:10:06 S1-B2-r3 MODE=split FABRIC=off
+08:11:50 S1-P-r3 MODE=split FABRIC=on
+08:13:34 S2-B0-r3 MODE=mono FABRIC=off
+08:15:17 S2-B2-r3 MODE=split FABRIC=off
+08:17:18 S2-P-r3 MODE=split FABRIC=on
+08:19:02 S3-B0-r3 MODE=mono FABRIC=off
+08:21:39 S3-B2-r3 MODE=split FABRIC=off
+08:24:17 S3-P-r3 MODE=split FABRIC=on
+08:26:56 S4-B0-r3 MODE=mono FABRIC=off
+08:28:40 S4-B2-r3 MODE=split FABRIC=off CTRL=1
+08:30:27 S4-P-r3 MODE=split FABRIC=on CTRL=1 UL_SCALE=30
+08:32:14 H2-mono-r3 MODE=mono FABRIC=off
+08:33:57 H2-split-r3 MODE=split FABRIC=off
+08:35:40 S1-B0-r4 MODE=mono FABRIC=off
+08:37:24 S1-B2-r4 MODE=split FABRIC=off
+08:39:08 S1-P-r4 MODE=split FABRIC=on
+08:40:53 S2-B0-r4 MODE=mono FABRIC=off
+08:42:36 S2-B2-r4 MODE=split FABRIC=off
+08:44:36 S2-P-r4 MODE=split FABRIC=on
+08:46:21 S3-B0-r4 MODE=mono FABRIC=off
+08:48:58 S3-B2-r4 MODE=split FABRIC=off
+08:51:37 S3-P-r4 MODE=split FABRIC=on
+08:54:14 S4-B0-r4 MODE=mono FABRIC=off
+08:56:00 S4-B2-r4 MODE=split FABRIC=off CTRL=1
+08:57:46 S4-P-r4 MODE=split FABRIC=on CTRL=1 UL_SCALE=30
+08:59:32 H2-mono-r4 MODE=mono FABRIC=off
+09:01:15 H2-split-r4 MODE=split FABRIC=off
+09:02:58 S1-B0-r5 MODE=mono FABRIC=off
+09:04:42 S1-B2-r5 MODE=split FABRIC=off
+09:06:26 S1-P-r5 MODE=split FABRIC=on
+09:08:11 S2-B0-r5 MODE=mono FABRIC=off
+09:09:54 S2-B2-r5 MODE=split FABRIC=off
+09:11:39 S2-P-r5 MODE=split FABRIC=on
+09:13:23 S3-B0-r5 MODE=mono FABRIC=off
+09:16:00 S3-B2-r5 MODE=split FABRIC=off
+09:18:38 S3-P-r5 MODE=split FABRIC=on
+09:21:15 S4-B0-r5 MODE=mono FABRIC=off
+09:23:00 S4-B2-r5 MODE=split FABRIC=off CTRL=1
+09:24:46 S4-P-r5 MODE=split FABRIC=on CTRL=1 UL_SCALE=30
+09:26:33 H2-mono-r5 MODE=mono FABRIC=off
+09:28:16 H2-split-r5 MODE=split FABRIC=off
+09:30:01 S5
+fabric2: gỡ hết trên core
+09:30:26 CHAIN-P3 DONE
+09:30:34 chạy lại S1-B0-r1 MODE=mono FABRIC=off
+09:32:16 chạy lại S3-B0-r1 MODE=mono FABRIC=off
+09:34:52 chạy lại S4-B2-r1 MODE=split FABRIC=off CTRL=1
+09:36:39 chạy lại S4-P-r1 MODE=split FABRIC=on CTRL=1 UL_SCALE=30
+09:38:25 RERUN DONE

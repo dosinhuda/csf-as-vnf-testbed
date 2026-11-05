@@ -1,0 +1,2 @@
+N                           CPU
+cse-mono-6db4b7846c-prtjk   1

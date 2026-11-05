@@ -1,0 +1,6 @@
+N                         CPU
+dmg-dbdd56568-wbmz5       100m
+dmr-5ddcd4d8d7-c582q      300m
+misc-7fb6ff555c-p56s7     1
+regsec-5558556567-fbmqv   200m
+subnot-7666686776-znh4d   1

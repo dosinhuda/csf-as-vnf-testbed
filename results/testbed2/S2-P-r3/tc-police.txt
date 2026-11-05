@@ -1,0 +1,40 @@
+	action order 1:  police 0x65 rate 64Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 17069 bytes 131 pkt (dropped 0, overlimits 0 requeues 0) 
+	action order 1:  police 0x65 rate 64Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 17069 bytes 131 pkt (dropped 0, overlimits 0 requeues 0) 
+	action order 1:  police 0x66 rate 32Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 3764 bytes 38 pkt (dropped 0, overlimits 0 requeues 0) 
+	action order 1:  police 0x67 rate 48Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 1133588 bytes 4709 pkt (dropped 2588, overlimits 2588 requeues 0) 
+	action order 1:  police 0x68 rate 16Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+	action order 1:  police 0x69 rate 64Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 14562 bytes 120 pkt (dropped 0, overlimits 0 requeues 0) 
+	action order 1:  police 0x69 rate 64Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 14562 bytes 120 pkt (dropped 0, overlimits 0 requeues 0) 
+	action order 1:  police 0x6a rate 32Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 3491 bytes 46 pkt (dropped 0, overlimits 0 requeues 0) 
+	action order 1:  police 0x6b rate 48Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 89449 bytes 527 pkt (dropped 0, overlimits 0 requeues 0) 
+	action order 1:  police 0x6c rate 16Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+	action order 1:  police 0x6d rate 64Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 13895 bytes 118 pkt (dropped 0, overlimits 0 requeues 0) 
+	action order 1:  police 0x6d rate 64Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 13895 bytes 118 pkt (dropped 0, overlimits 0 requeues 0) 
+	action order 1:  police 0x6e rate 32Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 3773 bytes 48 pkt (dropped 0, overlimits 0 requeues 0) 
+	action order 1:  police 0x6f rate 48Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 90566 bytes 538 pkt (dropped 0, overlimits 0 requeues 0) 
+	action order 1:  police 0x70 rate 16Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+	action order 1:  police 0x71 rate 64Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 14366 bytes 111 pkt (dropped 0, overlimits 0 requeues 0) 
+	action order 1:  police 0x71 rate 64Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 14366 bytes 111 pkt (dropped 0, overlimits 0 requeues 0) 
+	action order 1:  police 0x72 rate 32Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 2132 bytes 27 pkt (dropped 0, overlimits 0 requeues 0) 
+	action order 1:  police 0x73 rate 48Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 94244 bytes 540 pkt (dropped 0, overlimits 0 requeues 0) 
+	action order 1:  police 0x74 rate 16Kbit burst 3Kb mtu 2Kb action drop overhead 0b 
+	Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 

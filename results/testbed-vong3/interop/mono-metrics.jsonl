@@ -1,0 +1,1 @@
+{"role":"regsec","m":{"role":"mono","t":1793667022288,"ops":{"CSR":3,"DEREG":5,"REG":2,"CNT":2,"SUB":2,"NOTIFY_SENT":102,"CIN":100,"RET":40,"DIS":2},"calls":{},"cpu_ms":736.179,"rss_mb":55.52734375,"served":{"n":176,"p50":1.035312,"p95":2.400803,"p99":8.322979},"lag":{"n":100,"p50":0,"p95":1},"evq":0,"evqMax":1,"replay":null,"migrate":null,"nq":null,"up_s":31.1}}

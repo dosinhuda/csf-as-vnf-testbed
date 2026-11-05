@@ -1,0 +1,8 @@
+[2;36m          [0m[2;36m [0m[37mDEBUG  [0m [2;37mcsrMonitor - [0mRequesting remote        [2mRemoteCSEManager.py:598[0m
+[2;36m          [0m[2;36m [0m[37mDEBUG  [0m [2;37mcsrMonitor - [0mSending RETRIEVE request  [2mRequestManager.py:1175[0m
+[2;36m          [0m[2;36m [0m[37mDEBUG  [0m [2;37mcsrMonitor - [0mRetrieving local resource:     [2mDispatcher.py:442[0m
+[2;36m          [0m[2;36m [0m[37mDEBUG  [0m [2;37mcsrMonitor - [0mForwarding request to:    [2mRequestManager.py:1786[0m
+[2;36m          [0m[2;36m [0m[37mDEBUG  [0m [2;37mcsrMonitor - [0mOriginator: /id-mn is CSE [2mRequestManager.py:1797[0m
+[2;36m          [0m[2;36m [0m[37mDEBUG  [0m [2;37mcsrMonitor - [0mSending request: GET           [2mHttpServer.py:531[0m
+[2;36m          [0m[2;36m [0m[37mDEBUG  [0m [2;37mcsrMonitor -[0m[2;92m [0m[92mHTTP Request [0m[92m==>:[0m              [2mHttpServer.py:535[0m
+[2;36m          [0m[2;36m [0m[37mDEBUG  [0m [2;37mcsrMonitor -[0m[2;35m [0m[35mHTTP Response [0m[35m<== (200):[0m       [2mHttpServer.py:569[0m

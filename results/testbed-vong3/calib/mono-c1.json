@@ -1,0 +1,541 @@
+{
+ "host": "192.168.250.1",
+ "c": 1,
+ "t": 10,
+ "warm": 5,
+ "reps": 5,
+ "result": {
+  "REG": {
+   "c": 1,
+   "n": 18843,
+   "fail": 0,
+   "perSec": 1884.3,
+   "p50": 0.528,
+   "p95": 0.63,
+   "cpu_ms_per_op": {
+    "mono": 0.3378
+   },
+   "calls": {},
+   "notified": 0,
+   "cpu_reps": [
+    {
+     "mono": 0.3397
+    },
+    {
+     "mono": 0.3378
+    },
+    {
+     "mono": 0.3335
+    },
+    {
+     "mono": 0.3126
+    },
+    {
+     "mono": 0.3488
+    }
+   ]
+  },
+  "CIN_nosub": {
+   "c": 1,
+   "n": 19111,
+   "fail": 0,
+   "perSec": 1911.1,
+   "p50": 0.526,
+   "p95": 0.6,
+   "cpu_ms_per_op": {
+    "mono": 0.3252
+   },
+   "calls": {},
+   "notified": 0,
+   "cpu_reps": [
+    {
+     "mono": 0.3175
+    },
+    {
+     "mono": 0.3255
+    },
+    {
+     "mono": 0.3408
+    },
+    {
+     "mono": 0.3082
+    },
+    {
+     "mono": 0.3252
+    }
+   ]
+  },
+  "RET": {
+   "c": 1,
+   "n": 23272,
+   "fail": 0,
+   "perSec": 2327.2,
+   "p50": 0.399,
+   "p95": 0.469,
+   "cpu_ms_per_op": {
+    "mono": 0.1992
+   },
+   "calls": {},
+   "notified": 0,
+   "cpu_reps": [
+    {
+     "mono": 0.1992
+    },
+    {
+     "mono": 0.1866
+    },
+    {
+     "mono": 0.2004
+    },
+    {
+     "mono": 0.2036
+    },
+    {
+     "mono": 0.1971
+    }
+   ]
+  },
+  "DIS": {
+   "c": 1,
+   "n": 21915,
+   "fail": 0,
+   "perSec": 2191.5,
+   "p50": 0.422,
+   "p95": 0.494,
+   "cpu_ms_per_op": {
+    "mono": 0.2207
+   },
+   "calls": {},
+   "notified": 0,
+   "cpu_reps": [
+    {
+     "mono": 0.2173
+    },
+    {
+     "mono": 0.2165
+    },
+    {
+     "mono": 0.2213
+    },
+    {
+     "mono": 0.2207
+    },
+    {
+     "mono": 0.2213
+    }
+   ]
+  },
+  "CIN": {
+   "c": 1,
+   "n": 15171,
+   "fail": 0,
+   "perSec": 1517.1,
+   "p50": 0.511,
+   "p95": 1.715,
+   "cpu_ms_per_op": {
+    "mono": 0.7035
+   },
+   "calls": {},
+   "notified": 15171,
+   "cpu_reps": [
+    {
+     "mono": 0.6606
+    },
+    {
+     "mono": 1.925
+    },
+    {
+     "mono": 0.6636
+    },
+    {
+     "mono": 1.6595
+    },
+    {
+     "mono": 0.7035
+    }
+   ]
+  }
+ },
+ "runs": [
+  {
+   "order": [
+    "REG",
+    "CIN_nosub",
+    "RET",
+    "DIS",
+    "CIN"
+   ],
+   "result": {
+    "REG": {
+     "c": 1,
+     "n": 18843,
+     "fail": 0,
+     "perSec": 1884.3,
+     "p50": 0.471,
+     "p95": 0.63,
+     "cpu_ms_per_op": {
+      "mono": 0.3397
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "CIN_nosub": {
+     "c": 1,
+     "n": 19111,
+     "fail": 0,
+     "perSec": 1911.1,
+     "p50": 0.504,
+     "p95": 0.6,
+     "cpu_ms_per_op": {
+      "mono": 0.3175
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "RET": {
+     "c": 1,
+     "n": 23272,
+     "fail": 0,
+     "perSec": 2327.2,
+     "p50": 0.399,
+     "p95": 0.469,
+     "cpu_ms_per_op": {
+      "mono": 0.1992
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "DIS": {
+     "c": 1,
+     "n": 21915,
+     "fail": 0,
+     "perSec": 2191.5,
+     "p50": 0.421,
+     "p95": 0.494,
+     "cpu_ms_per_op": {
+      "mono": 0.2173
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "CIN": {
+     "c": 1,
+     "n": 15171,
+     "fail": 0,
+     "perSec": 1517.1,
+     "p50": 0.499,
+     "p95": 1.715,
+     "cpu_ms_per_op": {
+      "mono": 0.6606
+     },
+     "calls": {},
+     "notified": 15171
+    }
+   }
+  },
+  {
+   "order": [
+    "CIN_nosub",
+    "RET",
+    "DIS",
+    "CIN",
+    "REG"
+   ],
+   "result": {
+    "CIN_nosub": {
+     "c": 1,
+     "n": 17684,
+     "fail": 0,
+     "perSec": 1768.4,
+     "p50": 0.526,
+     "p95": 0.651,
+     "cpu_ms_per_op": {
+      "mono": 0.3255
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "RET": {
+     "c": 1,
+     "n": 24767,
+     "fail": 0,
+     "perSec": 2476.7,
+     "p50": 0.387,
+     "p95": 0.448,
+     "cpu_ms_per_op": {
+      "mono": 0.1866
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "DIS": {
+     "c": 1,
+     "n": 22284,
+     "fail": 0,
+     "perSec": 2228.4,
+     "p50": 0.419,
+     "p95": 0.491,
+     "cpu_ms_per_op": {
+      "mono": 0.2165
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "CIN": {
+     "c": 1,
+     "n": 5201,
+     "fail": 0,
+     "perSec": 520.1,
+     "p50": 1.788,
+     "p95": 2.154,
+     "cpu_ms_per_op": {
+      "mono": 1.925
+     },
+     "calls": {},
+     "notified": 5201
+    },
+    "REG": {
+     "c": 1,
+     "n": 17333,
+     "fail": 0,
+     "perSec": 1733.3,
+     "p50": 0.529,
+     "p95": 0.631,
+     "cpu_ms_per_op": {
+      "mono": 0.3378
+     },
+     "calls": {},
+     "notified": 0
+    }
+   }
+  },
+  {
+   "order": [
+    "RET",
+    "DIS",
+    "CIN",
+    "REG",
+    "CIN_nosub"
+   ],
+   "result": {
+    "RET": {
+     "c": 1,
+     "n": 22914,
+     "fail": 0,
+     "perSec": 2291.4,
+     "p50": 0.401,
+     "p95": 0.48,
+     "cpu_ms_per_op": {
+      "mono": 0.2004
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "DIS": {
+     "c": 1,
+     "n": 21428,
+     "fail": 0,
+     "perSec": 2142.8,
+     "p50": 0.423,
+     "p95": 0.517,
+     "cpu_ms_per_op": {
+      "mono": 0.2213
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "CIN": {
+     "c": 1,
+     "n": 15091,
+     "fail": 0,
+     "perSec": 1509.1,
+     "p50": 0.508,
+     "p95": 1.749,
+     "cpu_ms_per_op": {
+      "mono": 0.6636
+     },
+     "calls": {},
+     "notified": 15091
+    },
+    "REG": {
+     "c": 1,
+     "n": 17409,
+     "fail": 0,
+     "perSec": 1740.9,
+     "p50": 0.528,
+     "p95": 0.627,
+     "cpu_ms_per_op": {
+      "mono": 0.3335
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "CIN_nosub": {
+     "c": 1,
+     "n": 17054,
+     "fail": 0,
+     "perSec": 1705.4,
+     "p50": 0.527,
+     "p95": 0.676,
+     "cpu_ms_per_op": {
+      "mono": 0.3408
+     },
+     "calls": {},
+     "notified": 0
+    }
+   }
+  },
+  {
+   "order": [
+    "DIS",
+    "CIN",
+    "REG",
+    "CIN_nosub",
+    "RET"
+   ],
+   "result": {
+    "DIS": {
+     "c": 1,
+     "n": 21675,
+     "fail": 0,
+     "perSec": 2167.5,
+     "p50": 0.422,
+     "p95": 0.515,
+     "cpu_ms_per_op": {
+      "mono": 0.2207
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "CIN": {
+     "c": 1,
+     "n": 6032,
+     "fail": 0,
+     "perSec": 603.2,
+     "p50": 1.798,
+     "p95": 2.098,
+     "cpu_ms_per_op": {
+      "mono": 1.6595
+     },
+     "calls": {},
+     "notified": 6032
+    },
+    "REG": {
+     "c": 1,
+     "n": 18025,
+     "fail": 0,
+     "perSec": 1802.5,
+     "p50": 0.515,
+     "p95": 0.607,
+     "cpu_ms_per_op": {
+      "mono": 0.3126
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "CIN_nosub": {
+     "c": 1,
+     "n": 18355,
+     "fail": 0,
+     "perSec": 1835.5,
+     "p50": 0.511,
+     "p95": 0.61,
+     "cpu_ms_per_op": {
+      "mono": 0.3082
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "RET": {
+     "c": 1,
+     "n": 23034,
+     "fail": 0,
+     "perSec": 2303.4,
+     "p50": 0.399,
+     "p95": 0.529,
+     "cpu_ms_per_op": {
+      "mono": 0.2036
+     },
+     "calls": {},
+     "notified": 0
+    }
+   }
+  },
+  {
+   "order": [
+    "CIN",
+    "REG",
+    "CIN_nosub",
+    "RET",
+    "DIS"
+   ],
+   "result": {
+    "CIN": {
+     "c": 1,
+     "n": 14231,
+     "fail": 0,
+     "perSec": 1423.1,
+     "p50": 0.511,
+     "p95": 1.777,
+     "cpu_ms_per_op": {
+      "mono": 0.7035
+     },
+     "calls": {},
+     "notified": 14231
+    },
+    "REG": {
+     "c": 1,
+     "n": 16771,
+     "fail": 0,
+     "perSec": 1677.1,
+     "p50": 0.531,
+     "p95": 0.71,
+     "cpu_ms_per_op": {
+      "mono": 0.3488
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "CIN_nosub": {
+     "c": 1,
+     "n": 17428,
+     "fail": 0,
+     "perSec": 1742.8,
+     "p50": 0.53,
+     "p95": 0.677,
+     "cpu_ms_per_op": {
+      "mono": 0.3252
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "RET": {
+     "c": 1,
+     "n": 24222,
+     "fail": 0,
+     "perSec": 2422.2,
+     "p50": 0.388,
+     "p95": 0.45,
+     "cpu_ms_per_op": {
+      "mono": 0.1971
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "DIS": {
+     "c": 1,
+     "n": 21467,
+     "fail": 0,
+     "perSec": 2146.7,
+     "p50": 0.425,
+     "p95": 0.566,
+     "cpu_ms_per_op": {
+      "mono": 0.2213
+     },
+     "calls": {},
+     "notified": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+# Năm CNF theo Bảng II và Ingress, trong namespace onem2m.
+# Giai đoạn 1: mỗi CNF chạy một bản CSE dùng chung kho dữ liệu (ACME với PostgreSQL hoặc tương đương),
+# Ingress chia lưu lượng theo CSF đích. Việc tách hẳn mã CSF khỏi CSE là gói công việc WP1, chưa có ở đây.
+# DSCP theo lớp được đánh bằng iptables trong initContainer (cần NET_ADMIN), khớp PROFILE trong sim/rules.js.
+apiVersion: v1
+kind: Namespace
+metadata: { name: onem2m }
+---
+apiVersion: v1
+kind: ConfigMap
+metadata: { name: csf-map, namespace: onem2m }
+data:
+  BACKENDS: '{"REGSEC":"http://regsec:8001","SUBNOT":"http://subnot:8002","DMR":"http://dmr:8003","DMG":"http://dmg:8004","MISC":"http://misc:8005"}'
+---
+# Mẫu cho một CNF; nhân bản cho regsec (8001, DSCP 46), subnot (8002, DSCP 46), dmr (8003, DSCP 18),
+# dmg (8004, DSCP 8), misc (8005, DSCP 26). Script deploy/k8s/render.sh sinh đủ năm bản từ mẫu này.
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: __NAME__, namespace: onem2m, labels: { app: __NAME__, csf-class: "__CLASS__" } }
+spec:
+  replicas: 1
+  selector: { matchLabels: { app: __NAME__ } }
+  template:
+    metadata: { labels: { app: __NAME__, csf-class: "__CLASS__" } }
+    spec:
+      initContainers:
+        - name: dscp
+          image: alpine:3.19
+          securityContext: { capabilities: { add: ["NET_ADMIN"] } }
+          command: ["sh", "-c", "apk add --no-cache iptables >/dev/null && iptables -t mangle -A OUTPUT -p tcp --sport __PORT__ -j DSCP --set-dscp __DSCP__ && iptables -t mangle -A OUTPUT -p tcp --dport 9000 -j DSCP --set-dscp 46"]
+      containers:
+        - name: cse
+          image: __CSE_IMAGE__
+          ports: [{ containerPort: __PORT__ }]
+          env: [{ name: CSE_HTTP_PORT, value: "__PORT__" }]
+          resources: { requests: { cpu: "__CPU__" }, limits: { cpu: "__CPU__" } }
+---
+apiVersion: v1
+kind: Service
+metadata: { name: __NAME__, namespace: onem2m }
+spec: { selector: { app: __NAME__ }, ports: [{ port: __PORT__, targetPort: __PORT__ }] }

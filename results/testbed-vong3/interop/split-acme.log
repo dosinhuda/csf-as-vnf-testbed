@@ -1,0 +1,8 @@
+[2;36m           [0m        registrarCSE: /id-in URI:             [2m                       [0m
+[2;36m          [0m[2;36m [0m[37mDEBUG  [0m [2;37mcsrMonitor - [0mRetrieving local resource:     [2mDispatcher.py:442[0m
+[2;36m          [0m[2;36m [0m[37mDEBUG  [0m [2;37mregistreeC - [0mNot registered to        [2mRemoteCSEManager.py:826[0m
+[2;36m           [0m        registrar CSE, cannot update own      [2m                       [0m
+[2;36m           [0m        remote CSR                            [2m                       [0m
+[2;36m          [0m[2;36m [0m[37mDEBUG  [0m [2;37mcsrMonitor - [0mPerform deactivation check for:  [2mResource.py:245[0m
+[2;36m          [0m[2;36m [0m[37mDEBUG  [0m [2;37mcsrMonitor - [0mDeactivating and removing        [2mResource.py:270[0m
+[2;36m          [0m[2;36m [0m[37mDEBUG  [0m [2;37mcsrMonitor - [0mChecking operation    [2mNotificationManager.py:245[0m

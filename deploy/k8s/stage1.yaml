@@ -1,0 +1,28 @@
+# Giai đoạn 1 trên testbed thật: một ACME CSE và năm CNF chuyển tiếp theo nhóm CSF (Bảng II).
+# Cổng NodePort 30081 đến 30085 là cổng mà UE gửi tới; rule của SD-Core khớp theo các cổng này.
+# Tạo trước: kubectl create configmap csf-forward-code -n onem2m --from-file=csf-forward.js
+apiVersion: v1
+kind: Namespace
+metadata: { name: onem2m }
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: acme, namespace: onem2m }
+spec:
+  replicas: 1
+  # Recreate: pod giữ chỗ 8 lõi, cập nhật cuốn chiếu sẽ kẹt Pending vì không đủ chỗ cho hai pod cùng lúc.
+  strategy: { type: Recreate }
+  selector: { matchLabels: { app: acme } }
+  template:
+    metadata: { labels: { app: acme } }
+    spec:
+      containers:
+        - name: acme
+          image: ankraft/acme-onem2m-cse:latest
+          ports: [{ containerPort: 8080 }]
+          resources: { limits: { cpu: "8" } }
+---
+apiVersion: v1
+kind: Service
+metadata: { name: acme, namespace: onem2m }
+spec: { selector: { app: acme }, ports: [{ port: 8080, targetPort: 8080 }] }

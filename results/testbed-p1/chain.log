@@ -1,0 +1,81 @@
+11:01:30 BẮT ĐẦU; dừng tạm: dev-peer0.org2.example.com-charging_1.3-0a20e1e04e33c355ff5fb0e9ee173ccc3c76c3d444a0c72b012c2a483cc55c40 host-a-peer0.org2.example.com-1 host-a-orderer.ord2.example.com-1 
+dev-peer0.org2.example.com-charging_1.3-0a20e1e04e33c355ff5fb0e9ee173ccc3c76c3d444a0c72b012c2a483cc55c40
+host-a-peer0.org2.example.com-1
+host-a-orderer.ord2.example.com-1
+11:01:31 đo công suất theo lõi
+11:07:50 S3-B0-r1
+11:09:48 S3-B1-r1
+11:11:51 S3-B2-r1
+11:13:54 S3-B3-r1
+11:15:56 S3-P-r1
+11:17:57 S1-B1-r1
+11:19:58 S1-B2-r1
+11:22:01 S1-B3-r1
+11:24:02 S1-P-r1
+11:26:03 S2-B2-r1
+11:28:05 S2-B3-r1
+11:30:07 S2-P-r1
+11:32:08 S4a-P-r1
+11:34:09 S4b-P-r1
+11:36:10 S3-B0-r2
+11:38:09 S3-B1-r2
+11:40:11 S3-B2-r2
+11:42:15 S3-B3-r2
+11:44:16 S3-P-r2
+11:46:16 S1-B1-r2
+11:48:17 S1-B2-r2
+11:50:20 S1-B3-r2
+11:52:21 S1-P-r2
+11:54:22 S2-B2-r2
+11:56:24 S2-B3-r2
+11:58:25 S2-P-r2
+12:00:26 S4a-P-r2
+12:02:28 S4b-P-r2
+12:04:29 S3-B0-r3
+12:06:28 S3-B1-r3
+12:08:30 S3-B2-r3
+12:10:32 S3-B3-r3
+12:12:34 S3-P-r3
+12:14:35 S1-B1-r3
+12:16:37 S1-B2-r3
+12:18:39 S1-B3-r3
+12:20:41 S1-P-r3
+12:22:42 S2-B2-r3
+12:24:44 S2-B3-r3
+12:26:45 S2-P-r3
+12:28:46 S4a-P-r3
+12:30:47 S4b-P-r3
+12:32:49 S3-B0-r4
+12:34:48 S3-B1-r4
+12:36:49 S3-B2-r4
+12:38:52 S3-B3-r4
+12:40:52 S3-P-r4
+12:42:53 S1-B1-r4
+12:44:55 S1-B2-r4
+12:46:58 S1-B3-r4
+12:48:59 S1-P-r4
+12:51:01 S2-B2-r4
+12:53:04 S2-B3-r4
+12:55:04 S2-P-r4
+12:57:05 S4a-P-r4
+12:59:06 S4b-P-r4
+13:01:07 S3-B0-r5
+13:03:08 S3-B1-r5
+13:05:09 S3-B2-r5
+13:07:12 S3-B3-r5
+13:09:13 S3-P-r5
+13:11:14 S1-B1-r5
+13:13:16 S1-B2-r5
+13:15:18 S1-B3-r5
+13:17:19 S1-P-r5
+13:19:21 S2-B2-r5
+13:21:24 S2-B3-r5
+13:23:25 S2-P-r5
+13:25:26 S4a-P-r5
+13:27:27 S4b-P-r5
+Error response from daemon: No such container: dev-peer0.org2.example.com-charging_1.3-0a20e1e04e33c355ff5fb0e9ee173ccc3c76c3d444a0c72b012c2a483cc55c40
+host-a-peer0.org2.example.com-1
+host-a-orderer.ord2.example.com-1
+failed to start containers: dev-peer0.org2.example.com-charging_1.3-0a20e1e04e33c355ff5fb0e9ee173ccc3c76c3d444a0c72b012c2a483cc55c40
+13:29:29 bật lại: dev-peer0.org2.example.com-charging_1.3-0a20e1e04e33c355ff5fb0e9ee173ccc3c76c3d444a0c72b012c2a483cc55c40 host-a-peer0.org2.example.com-1 host-a-orderer.ord2.example.com-1 
+13:29:29 CHAIN-P1 DONE

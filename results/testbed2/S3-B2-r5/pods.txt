@@ -1,0 +1,6 @@
+NAME                      READY   STATUS    RESTARTS   AGE   IP           NODE    NOMINATED NODE   READINESS GATES
+dmg-54ffb9b587-shqlj      1/1     Running   0          3s    10.42.0.92   node1   <none>           <none>
+dmr-84967c58bd-9rnlv      1/1     Running   0          4s    10.42.0.91   node1   <none>           <none>
+misc-659d9fb67b-nsskj     1/1     Running   0          3s    10.42.0.93   node1   <none>           <none>
+regsec-7f4774b67d-chzhj   1/1     Running   0          3s    10.42.0.95   node1   <none>           <none>
+subnot-7d9fb4fcfc-87gtq   1/1     Running   0          3s    10.42.0.94   node1   <none>           <none>

@@ -1,0 +1,2 @@
+N                           CPU
+cse-mono-67d5c9597f-ftxm5   1

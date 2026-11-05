@@ -1,0 +1,14 @@
+[Unit]
+Description=oneM2M notification listener (port 1400) for OM2M tests
+After=network-online.target om2m-mn-cse.service
+Wants=network-online.target
+
+[Service]
+User=<user>
+WorkingDirectory=/home/<user>/om2m-notify
+ExecStart=/usr/bin/python3 /home/<user>/om2m-notify/listener.py 1400 /home/<user>/om2m-notify/notify.log
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,2 @@
+N                           CPU
+cse-mono-7997f7b9c7-h6q9z   1

@@ -1,0 +1,6 @@
+N                         CPU
+dmg-567ddb6dfd-9jgvz      100m
+dmr-6f7dfcd845-r8pds      300m
+misc-7f5988f6f5-ngq9m     200m
+regsec-74bbcc89c7-rc44w   200m
+subnot-6b8948bdbb-56jr7   300m

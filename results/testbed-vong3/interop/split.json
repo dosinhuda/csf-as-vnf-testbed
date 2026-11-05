@@ -1,0 +1,89 @@
+{
+ "mode": "split",
+ "ip": "10.42.2.48",
+ "csrAtOurCSE": {
+  "st": 200,
+  "b": "{\"m2m:csr\":{\"rn\":\"id-mn\",\"rr\":true,\"cst\":2,\"csz\":[\"application/json\",\"application/vnd.onem2m-res+json\",\"application/cbor\",\"application/vnd.onem2m-res+cbor\"],\"srv\":[\"2a\",\"3\",\"4\",\"5\"],\"csi\":\"//acme.exam"
+ },
+ "cbViaAcme": {
+  "st": 200,
+  "waited_s": 0,
+  "b": "{\"m2m:cb\": {\"ri\": \"id-in\", \"rn\": \"cse-in\", \"csi\": \"/id-in\", \"spi\": \"//p3.example.net\", \"ty\": 5, \"cst\": 1, \"srv\": [\"3\"], \"srt\": [2, 3, 4, 5, 16, 23], \"poa\": [\"http://regsec:8001\"], \"ct\": \"20260101T0000"
+ },
+ "viaAcme": {
+  "label": "via-acme",
+  "REG": {
+   "st": 201,
+   "rsc": "2001",
+   "ms": 152.56,
+   "aei": "/id-mn/Cinterop1"
+  },
+  "CNT": {
+   "st": 201,
+   "ms": 244.79
+  },
+  "SUB": {
+   "st": 201,
+   "ms": 194.73
+  },
+  "CIN": {
+   "n": 50,
+   "ok": 50,
+   "p50": 37.41,
+   "p95": 159.67,
+   "notified": 51
+  },
+  "RET": {
+   "ok": 20,
+   "p50": 33.87,
+   "con": "v49"
+  },
+  "DIS": {
+   "st": 200,
+   "ms": 639.01,
+   "n": 5
+  },
+  "DEL": {
+   "st": 200,
+   "ms": 38.23
+  }
+ },
+ "direct": {
+  "label": "direct",
+  "REG": {
+   "st": 201,
+   "rsc": "2001",
+   "ms": 3.32,
+   "aei": "Cinterop2"
+  },
+  "CNT": {
+   "st": 201,
+   "ms": 6.27
+  },
+  "SUB": {
+   "st": 201,
+   "ms": 11.4
+  },
+  "CIN": {
+   "n": 50,
+   "ok": 50,
+   "p50": 3.12,
+   "p95": 73.49,
+   "notified": 50
+  },
+  "RET": {
+   "ok": 20,
+   "p50": 2.46,
+   "con": "v49"
+  },
+  "DIS": {
+   "st": 200,
+   "ms": 10.67,
+   "n": 5
+  },
+  "DEL": {
+   "st": 200,
+   "ms": 2.12
+  }
+ }
+}

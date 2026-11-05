@@ -1,0 +1,6 @@
+fabric2: tắt QoS, một hàng FIFO 20mbit trên core
+CSE split sẵn sàng (HTTP 200), fabric off, S1
+[t0] setup AE 201, CNT 201, SUB 201
+[t1] setup AE 201, CNT 201, SUB 201
+[t2] setup AE 201, CNT 201, SUB 201
+[t3] setup AE 201, CNT 201, SUB 201

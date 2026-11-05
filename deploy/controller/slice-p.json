@@ -1,0 +1,27 @@
+{
+ "slice-name": "default",
+ "slice-id": { "sst": "1", "sd": "010203" },
+ "site-device-group": ["user-group1"],
+ "site-info": {
+  "site-name": "enterprise",
+  "plmn": { "mcc": "001", "mnc": "01" },
+  "gNodeBs": [{ "name": "gnb1", "tac": 1 }, { "name": "gnb2", "tac": 2 }],
+  "upf": { "upf-name": "upf", "upf-port": 8805 }
+ },
+ "application-filtering-rules": [
+  { "rule-name": "CSF-C0-REGSEC-SUBNOT", "priority": 10, "action": "permit", "endpoint": "192.168.250.1/32", "protocol": 6,
+    "dest-port-start": 30081, "dest-port-end": 30082, "app-mbr-uplink": 64000, "app-mbr-downlink": 64000, "bitrate-unit": "bps",
+    "traffic-class": { "name": "csf-c0", "qci": 9, "arp": 6, "pdb": 300, "pelr": 6 } },
+  { "rule-name": "CSF-C1-MISC", "priority": 11, "action": "permit", "endpoint": "192.168.250.1/32", "protocol": 6,
+    "dest-port-start": 30085, "dest-port-end": 30085, "app-mbr-uplink": 32000, "app-mbr-downlink": 64000, "bitrate-unit": "bps",
+    "traffic-class": { "name": "csf-c1", "qci": 9, "arp": 6, "pdb": 300, "pelr": 6 } },
+  { "rule-name": "CSF-C2-DMR", "priority": 12, "action": "permit", "endpoint": "192.168.250.1/32", "protocol": 6,
+    "dest-port-start": 30083, "dest-port-end": 30083, "app-mbr-uplink": 48000, "app-mbr-downlink": 512000, "bitrate-unit": "bps",
+    "traffic-class": { "name": "csf-c2", "qci": 9, "arp": 6, "pdb": 300, "pelr": 6 } },
+  { "rule-name": "CSF-C3-DMG", "priority": 13, "action": "permit", "endpoint": "192.168.250.1/32", "protocol": 6,
+    "dest-port-start": 30084, "dest-port-end": 30084, "app-mbr-uplink": 16000, "app-mbr-downlink": 1000000, "bitrate-unit": "bps",
+    "traffic-class": { "name": "csf-c3", "qci": 9, "arp": 6, "pdb": 300, "pelr": 6 } },
+  { "rule-name": "ALLOW-ALL", "priority": 250, "action": "permit", "endpoint": "0.0.0.0/0", "bitrate-unit": "bps",
+    "traffic-class": { "qci": 9, "arp": 6 } }
+ ]
+}

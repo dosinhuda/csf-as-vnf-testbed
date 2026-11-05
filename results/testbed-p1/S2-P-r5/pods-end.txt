@@ -1,0 +1,6 @@
+N                         CPU
+dmg-55f4c6c4fd-s42tp      100m
+dmr-67d9784449-dcs2d      300m
+misc-858cfc74c9-9tr2z     200m
+regsec-95cb46445-sgdpg    200m
+subnot-79cd5fb8b6-ddfkh   300m

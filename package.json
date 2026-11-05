@@ -1,0 +1,19 @@
+{
+  "name": "csf-as-vnf-testbed",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Simulator and testbed scripts for CSF-as-VNF (oneM2M CSFs as network functions over SD-Core)",
+  "engines": {
+    "node": ">=14"
+  },
+  "scripts": {
+    "validate": "node sim/validate.js",
+    "sim": "node sim/run.js 5 && node sim/summary.js && node sim/charts.js",
+    "testbed:aggregate": "node sim/aggregate-testbed.js && node sim/charts-testbed.js",
+    "testbed:aggregate:om2m": "node sim/aggregate-testbed.js OM2M-",
+    "p1:aggregate": "node sim/aggregate-p1.js results/testbed-p1 > results/testbed-p1/aggregate-p1.json && node sim/aggregate-p1.js results/testbed-p1x/raw x- > results/testbed-p1x/aggregate-p1x.json",
+    "p1:charts": "node sim/charts-p1.js && node sim/charts-p1x.js",
+    "p1:cluster": "node sim/cluster-sim.js --seeds 5"
+  },
+  "license": "AGPL-3.0-or-later"
+}

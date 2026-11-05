@@ -1,0 +1,2 @@
+N                          CPU
+cse-mono-cd6bfc6cf-sgk6f   1

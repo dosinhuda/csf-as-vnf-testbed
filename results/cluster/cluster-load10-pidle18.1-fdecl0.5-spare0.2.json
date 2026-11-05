@@ -1,0 +1,129 @@
+{
+ "params": {
+  "DT": 10,
+  "RHO": 0.6,
+  "C": 16,
+  "HOLD": 300,
+  "SPARE": 0.2,
+  "LEADM": 60,
+  "PIDLE": 18.1,
+  "PCORE": 4.72,
+  "INST": 250,
+  "TEN": 4,
+  "FDECL": 0.5,
+  "LOAD": 10,
+  "MPEAK": 25
+ },
+ "rows": [
+  {
+   "policy": "P",
+   "seed": 1,
+   "wake": 60,
+   "node_h": 557.925,
+   "kwh": 23.2404188289061,
+   "short_core_s": 431.0653115010973,
+   "short_min": 2.3333333333333335,
+   "peak_nodes": 33,
+   "reserved_core_h": 7115.005241755935
+  },
+  {
+   "policy": "P",
+   "seed": 2,
+   "wake": 60,
+   "node_h": 557.8666666666667,
+   "kwh": 23.259872578772566,
+   "short_core_s": 1983.874651141059,
+   "short_min": 4.666666666666667,
+   "peak_nodes": 33,
+   "reserved_core_h": 7121.172989183874
+  },
+  {
+   "policy": "P",
+   "seed": 3,
+   "wake": 60,
+   "node_h": 557.0888888888888,
+   "kwh": 23.210661921687223,
+   "short_core_s": 3258.158687893605,
+   "short_min": 5.5,
+   "peak_nodes": 33,
+   "reserved_core_h": 7108.644456082217
+  },
+  {
+   "policy": "P",
+   "seed": 4,
+   "wake": 60,
+   "node_h": 557.3805555555556,
+   "kwh": 23.21015211843077,
+   "short_core_s": 1528.742241304522,
+   "short_min": 3.5,
+   "peak_nodes": 33,
+   "reserved_core_h": 7106.922480202429
+  },
+  {
+   "policy": "P",
+   "seed": 5,
+   "wake": 60,
+   "node_h": 556.2666666666667,
+   "kwh": 23.148832150087447,
+   "short_core_s": 1380.064620599077,
+   "short_min": 3.8333333333333335,
+   "peak_nodes": 33,
+   "reserved_core_h": 7089.023132899902
+  },
+  {
+   "policy": "P",
+   "seed": 1,
+   "wake": 300,
+   "node_h": 566.3361111111111,
+   "kwh": 23.392659940017214,
+   "short_core_s": 3389.5838952170634,
+   "short_min": 14.5,
+   "peak_nodes": 33,
+   "reserved_core_h": 7236.322899924634
+  },
+  {
+   "policy": "P",
+   "seed": 2,
+   "wake": 300,
+   "node_h": 567.75,
+   "kwh": 23.438760912105856,
+   "short_core_s": 5249.478353645269,
+   "short_min": 5.333333333333333,
+   "peak_nodes": 34,
+   "reserved_core_h": 7241.276566608045
+  },
+  {
+   "policy": "P",
+   "seed": 3,
+   "wake": 300,
+   "node_h": 567.0527777777778,
+   "kwh": 23.391008310576126,
+   "short_core_s": 8390.98833847224,
+   "short_min": 16.833333333333332,
+   "peak_nodes": 33,
+   "reserved_core_h": 7227.5838061409895
+  },
+  {
+   "policy": "P",
+   "seed": 4,
+   "wake": 300,
+   "node_h": 567.2305555555556,
+   "kwh": 23.388437118430737,
+   "short_core_s": 1588.1983378444274,
+   "short_min": 7.333333333333333,
+   "peak_nodes": 33,
+   "reserved_core_h": 7227.080435308334
+  },
+  {
+   "policy": "P",
+   "seed": 5,
+   "wake": 300,
+   "node_h": 564.1916666666667,
+   "kwh": 23.292274650087457,
+   "short_core_s": 7500.141345116765,
+   "short_min": 21.666666666666668,
+   "peak_nodes": 34,
+   "reserved_core_h": 7203.094379250121
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+V0 rho=0.5 cao: sim 10.686 ms, giai tich 10.667 ms (0.18%); thap: sim 13.344, giai tich 13.333 (0.08%)
+V0 rho=0.7 cao: sim 12.359 ms, giai tich 12.308 ms (0.41%); thap: sim 22.619, giai tich 22.359 (1.16%)
+V0 rho=0.9 cao: sim 14.607 ms, giai tich 14.545 ms (0.42%); thap: sim 75.529, giai tich 73.455 (2.82%)
+V1 c=1 rho=0.7: sim 3.3464 ms, Erlang C 3.3333 ms (0.39%), n=1330783
+V1 c=3 rho=0.7: sim 1.5457 ms, Erlang C 1.5470 ms (-0.09%), n=3990362
+V1 c=3 rho=0.9: sim 3.7248 ms, Erlang C 3.7235 ms (0.03%), n=5131138
+V1 c=8 rho=0.9: sim 1.8805 ms, Erlang C 1.8769 ms (0.19%), n=13684342

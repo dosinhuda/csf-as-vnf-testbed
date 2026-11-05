@@ -1,0 +1,2 @@
+NAME                        READY   STATUS    RESTARTS   AGE   IP           NODE    NOMINATED NODE   READINESS GATES
+cse-mono-5bc9c46ff6-jztnj   1/1     Running   0          2s    10.42.0.60   node1   <none>           <none>

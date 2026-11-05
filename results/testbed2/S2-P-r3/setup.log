@@ -1,0 +1,6 @@
+fabric2: bật P trên core, đường xuống 20mbit với 3 lớp HTB và 20 bộ lọc, DMG 4mbit mỗi tenant; đường lên 16 policer
+CSE split sẵn sàng (HTTP 200), fabric on, S2
+[t0] setup AE 201, CNT 201, SUB 201
+[t1] setup AE 201, CNT 201, SUB 201
+[t2] setup AE 201, CNT 201, SUB 201
+[t3] setup AE 201, CNT 201, SUB 201

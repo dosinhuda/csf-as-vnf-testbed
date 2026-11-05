@@ -1,0 +1,129 @@
+{
+ "params": {
+  "DT": 10,
+  "RHO": 0.6,
+  "C": 16,
+  "HOLD": 300,
+  "SPARE": 0,
+  "LEADM": 60,
+  "PIDLE": 18.1,
+  "PCORE": 4.72,
+  "INST": 250,
+  "TEN": 4,
+  "FDECL": 0.5,
+  "LOAD": 10,
+  "MPEAK": 25
+ },
+ "rows": [
+  {
+   "policy": "P",
+   "seed": 1,
+   "wake": 60,
+   "node_h": 466.6638888888889,
+   "kwh": 21.588592717794977,
+   "short_core_s": 62750.15415940604,
+   "short_min": 28.666666666666668,
+   "peak_nodes": 28,
+   "reserved_core_h": 7115.005241755935
+  },
+  {
+   "policy": "P",
+   "seed": 2,
+   "wake": 60,
+   "node_h": 467.24444444444447,
+   "kwh": 21.619610356550254,
+   "short_core_s": 63419.77943103425,
+   "short_min": 25.333333333333332,
+   "peak_nodes": 28,
+   "reserved_core_h": 7121.172989183874
+  },
+  {
+   "policy": "P",
+   "seed": 3,
+   "wake": 60,
+   "node_h": 466.4888888888889,
+   "kwh": 21.570801921687213,
+   "short_core_s": 70661.60308303978,
+   "short_min": 30,
+   "peak_nodes": 27,
+   "reserved_core_h": 7108.644456082217
+  },
+  {
+   "policy": "P",
+   "seed": 4,
+   "wake": 60,
+   "node_h": 467.19444444444446,
+   "kwh": 21.577783507319594,
+   "short_core_s": 58877.518045644865,
+   "short_min": 28.5,
+   "peak_nodes": 27,
+   "reserved_core_h": 7106.922480202429
+  },
+  {
+   "policy": "P",
+   "seed": 5,
+   "wake": 60,
+   "node_h": 464.95,
+   "kwh": 21.496000483421064,
+   "short_core_s": 69348.05042668847,
+   "short_min": 27.333333333333332,
+   "peak_nodes": 28,
+   "reserved_core_h": 7089.023132899902
+  },
+  {
+   "policy": "P",
+   "seed": 1,
+   "wake": 300,
+   "node_h": 474.69444444444446,
+   "kwh": 21.733945773350534,
+   "short_core_s": 271732.55599101423,
+   "short_min": 94.66666666666667,
+   "peak_nodes": 28,
+   "reserved_core_h": 7236.322899924634
+  },
+  {
+   "policy": "P",
+   "seed": 2,
+   "wake": 300,
+   "node_h": 474.5361111111111,
+   "kwh": 21.751589523216918,
+   "short_core_s": 250746.93509109557,
+   "short_min": 103.16666666666667,
+   "peak_nodes": 28,
+   "reserved_core_h": 7241.276566608045
+  },
+  {
+   "policy": "P",
+   "seed": 3,
+   "wake": 300,
+   "node_h": 474.2138888888889,
+   "kwh": 21.710624421687186,
+   "short_core_s": 293530.25593461044,
+   "short_min": 92,
+   "peak_nodes": 27,
+   "reserved_core_h": 7227.5838061409895
+  },
+  {
+   "policy": "P",
+   "seed": 4,
+   "wake": 300,
+   "node_h": 474.9972222222222,
+   "kwh": 21.719013785097346,
+   "short_core_s": 251236.55389074938,
+   "short_min": 106.16666666666667,
+   "peak_nodes": 27,
+   "reserved_core_h": 7227.080435308334
+  },
+  {
+   "policy": "P",
+   "seed": 5,
+   "wake": 300,
+   "node_h": 472.7111111111111,
+   "kwh": 21.63647659453216,
+   "short_core_s": 301278.08901345776,
+   "short_min": 94.5,
+   "peak_nodes": 28,
+   "reserved_core_h": 7203.094379250121
+  }
+ ]
+}

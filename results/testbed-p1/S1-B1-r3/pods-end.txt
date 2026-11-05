@@ -1,0 +1,6 @@
+N                         CPU
+dmg-747c97c6f-97b6x       100m
+dmr-587bfb9446-fsngb      1
+misc-6bccbc5674-lwwjj     300m
+regsec-66c644c4fb-mk85h   200m
+subnot-5d8785bdd7-pfv6w   1

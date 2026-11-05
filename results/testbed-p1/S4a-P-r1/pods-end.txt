@@ -1,0 +1,6 @@
+N                         CPU
+dmg-64fff4479b-vsntv      100m
+dmr-79ff4f58b7-k6f9n      300m
+misc-7d985c6b97-rxx6n     200m
+regsec-574b9fb64c-mcm5w   200m
+subnot-7f97484c7b-7pvwb   300m

@@ -1,0 +1,815 @@
+{
+ "host": "192.168.250.1",
+ "c": 1,
+ "t": 10,
+ "warm": 5,
+ "reps": 5,
+ "result": {
+  "REG": {
+   "c": 1,
+   "n": 2110,
+   "fail": 0,
+   "perSec": 211,
+   "p50": 0.559,
+   "p95": 39.225,
+   "cpu_ms_per_op": {
+    "regsec": 0.3696,
+    "dmrsub": 0.0013,
+    "dmg": 0.0021,
+    "misc": 0.0014
+   },
+   "calls": {},
+   "notified": 0,
+   "cpu_reps": [
+    {
+     "regsec": 0.9505,
+     "dmrsub": 0.0036,
+     "dmg": 0.0063,
+     "misc": 0.004
+    },
+    {
+     "regsec": 0.4228,
+     "dmrsub": 0.0013,
+     "dmg": 0.002,
+     "misc": 0.0018
+    },
+    {
+     "regsec": 0.365,
+     "dmrsub": 0.0013,
+     "dmg": 0.0025,
+     "misc": 0.0014
+    },
+    {
+     "regsec": 0.3696,
+     "dmrsub": 0.0013,
+     "dmg": 0.0021,
+     "misc": 0.0013
+    },
+    {
+     "regsec": 0.3604,
+     "dmrsub": 0.0012,
+     "dmg": 0.0016,
+     "misc": 0.0013
+    }
+   ]
+  },
+  "CIN_nosub": {
+   "c": 1,
+   "n": 15524,
+   "fail": 0,
+   "perSec": 1552.4,
+   "p50": 0.554,
+   "p95": 0.721,
+   "cpu_ms_per_op": {
+    "regsec": 0.0006,
+    "dmrsub": 0.3563,
+    "dmg": 0.0009,
+    "misc": 0.0005
+   },
+   "calls": {
+    "dmrsub:access->regsec": {
+     "n": 1,
+     "mean_ms": 0.775
+    }
+   },
+   "notified": 0,
+   "cpu_reps": [
+    {
+     "regsec": 0.0006,
+     "dmrsub": 0.3687,
+     "dmg": 0.0038,
+     "misc": 0.0006
+    },
+    {
+     "regsec": 0.0005,
+     "dmrsub": 0.3549,
+     "dmg": 0.0009,
+     "misc": 0.0005
+    },
+    {
+     "regsec": 0.0007,
+     "dmrsub": 0.3563,
+     "dmg": 0.0007,
+     "misc": 0.0005
+    },
+    {
+     "regsec": 0.0006,
+     "dmrsub": 0.3728,
+     "dmg": 0.001,
+     "misc": 0.0005
+    },
+    {
+     "regsec": 0.0005,
+     "dmrsub": 0.3257,
+     "dmg": 0.0005,
+     "misc": 0.0004
+    }
+   ]
+  },
+  "RET": {
+   "c": 1,
+   "n": 21150,
+   "fail": 0,
+   "perSec": 2115,
+   "p50": 0.428,
+   "p95": 0.542,
+   "cpu_ms_per_op": {
+    "regsec": 0.0004,
+    "dmrsub": 0.2313,
+    "dmg": 0.0005,
+    "misc": 0.0004
+   },
+   "calls": {},
+   "notified": 0,
+   "cpu_reps": [
+    {
+     "regsec": 0.0005,
+     "dmrsub": 0.2314,
+     "dmg": 0.0005,
+     "misc": 0.0004
+    },
+    {
+     "regsec": 0.0004,
+     "dmrsub": 0.2238,
+     "dmg": 0.0007,
+     "misc": 0.0004
+    },
+    {
+     "regsec": 0.0004,
+     "dmrsub": 0.232,
+     "dmg": 0.0005,
+     "misc": 0.0004
+    },
+    {
+     "regsec": 0.0004,
+     "dmrsub": 0.2288,
+     "dmg": 0.0005,
+     "misc": 0.0004
+    },
+    {
+     "regsec": 0.0004,
+     "dmrsub": 0.2313,
+     "dmg": 0.0004,
+     "misc": 0.0003
+    }
+   ]
+  },
+  "DIS": {
+   "c": 1,
+   "n": 760,
+   "fail": 0,
+   "perSec": 76,
+   "p50": 0.981,
+   "p95": 68.501,
+   "cpu_ms_per_op": {
+    "regsec": 0.0066,
+    "dmrsub": 0.2548,
+    "dmg": 0.0113,
+    "misc": 0.6259
+   },
+   "calls": {
+    "misc:access->regsec": {
+     "n": 1,
+     "mean_ms": 0.711
+    },
+    "misc:query->dmr": {
+     "n": 760,
+     "mean_ms": 6.823
+    }
+   },
+   "notified": 0,
+   "cpu_reps": [
+    {
+     "regsec": 0.011,
+     "dmrsub": 0.3414,
+     "dmg": 0.0143,
+     "misc": 1.3327
+    },
+    {
+     "regsec": 0.0097,
+     "dmrsub": 0.2963,
+     "dmg": 0.0113,
+     "misc": 1.1725
+    },
+    {
+     "regsec": 0.0055,
+     "dmrsub": 0.2548,
+     "dmg": 0.0097,
+     "misc": 0.6259
+    },
+    {
+     "regsec": 0.0044,
+     "dmrsub": 0.2494,
+     "dmg": 0.0147,
+     "misc": 0.5256
+    },
+    {
+     "regsec": 0.0066,
+     "dmrsub": 0.2488,
+     "dmg": 0.0046,
+     "misc": 0.5314
+    }
+   ]
+  },
+  "CIN": {
+   "c": 1,
+   "n": 9335,
+   "fail": 0,
+   "perSec": 933.5,
+   "p50": 0.535,
+   "p95": 0.929,
+   "cpu_ms_per_op": {
+    "regsec": 0.0011,
+    "dmrsub": 0.6503,
+    "dmg": 0.0015,
+    "misc": 0.0011
+   },
+   "calls": {
+    "dmrsub:access->regsec": {
+     "n": 1,
+     "mean_ms": 0.771
+    }
+   },
+   "notified": 9335,
+   "cpu_reps": [
+    {
+     "regsec": 0.001,
+     "dmrsub": 0.6467,
+     "dmg": 0.0011,
+     "misc": 0.0011
+    },
+    {
+     "regsec": 0.0013,
+     "dmrsub": 0.9584,
+     "dmg": 0.0015,
+     "misc": 0.0012
+    },
+    {
+     "regsec": 0.0011,
+     "dmrsub": 0.6342,
+     "dmg": 0.0014,
+     "misc": 0.0011
+    },
+    {
+     "regsec": 0.0013,
+     "dmrsub": 0.8894,
+     "dmg": 0.0017,
+     "misc": 0.0012
+    },
+    {
+     "regsec": 0.0009,
+     "dmrsub": 0.6503,
+     "dmg": 0.0017,
+     "misc": 0.0008
+    }
+   ]
+  }
+ },
+ "runs": [
+  {
+   "order": [
+    "REG",
+    "CIN_nosub",
+    "RET",
+    "DIS",
+    "CIN"
+   ],
+   "result": {
+    "REG": {
+     "c": 1,
+     "n": 2110,
+     "fail": 0,
+     "perSec": 211,
+     "p50": 0.781,
+     "p95": 39.225,
+     "cpu_ms_per_op": {
+      "regsec": 0.9505,
+      "dmrsub": 0.0036,
+      "dmg": 0.0063,
+      "misc": 0.004
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "CIN_nosub": {
+     "c": 1,
+     "n": 15524,
+     "fail": 0,
+     "perSec": 1552.4,
+     "p50": 0.567,
+     "p95": 0.721,
+     "cpu_ms_per_op": {
+      "regsec": 0.0006,
+      "dmrsub": 0.3687,
+      "dmg": 0.0038,
+      "misc": 0.0006
+     },
+     "calls": {
+      "dmrsub:access->regsec": {
+       "n": 1,
+       "mean_ms": 0.775
+      }
+     },
+     "notified": 0
+    },
+    "RET": {
+     "c": 1,
+     "n": 21150,
+     "fail": 0,
+     "perSec": 2115,
+     "p50": 0.428,
+     "p95": 0.542,
+     "cpu_ms_per_op": {
+      "regsec": 0.0005,
+      "dmrsub": 0.2314,
+      "dmg": 0.0005,
+      "misc": 0.0004
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "DIS": {
+     "c": 1,
+     "n": 760,
+     "fail": 0,
+     "perSec": 76,
+     "p50": 1.297,
+     "p95": 68.501,
+     "cpu_ms_per_op": {
+      "regsec": 0.011,
+      "dmrsub": 0.3414,
+      "dmg": 0.0143,
+      "misc": 1.3327
+     },
+     "calls": {
+      "misc:access->regsec": {
+       "n": 1,
+       "mean_ms": 0.711
+      },
+      "misc:query->dmr": {
+       "n": 760,
+       "mean_ms": 6.823
+      }
+     },
+     "notified": 0
+    },
+    "CIN": {
+     "c": 1,
+     "n": 9335,
+     "fail": 0,
+     "perSec": 933.5,
+     "p50": 0.528,
+     "p95": 0.929,
+     "cpu_ms_per_op": {
+      "regsec": 0.001,
+      "dmrsub": 0.6467,
+      "dmg": 0.0011,
+      "misc": 0.0011
+     },
+     "calls": {
+      "dmrsub:access->regsec": {
+       "n": 1,
+       "mean_ms": 0.771
+      }
+     },
+     "notified": 9335
+    }
+   }
+  },
+  {
+   "order": [
+    "CIN_nosub",
+    "RET",
+    "DIS",
+    "CIN",
+    "REG"
+   ],
+   "result": {
+    "CIN_nosub": {
+     "c": 1,
+     "n": 16507,
+     "fail": 0,
+     "perSec": 1650.7,
+     "p50": 0.554,
+     "p95": 0.676,
+     "cpu_ms_per_op": {
+      "regsec": 0.0005,
+      "dmrsub": 0.3549,
+      "dmg": 0.0009,
+      "misc": 0.0005
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "RET": {
+     "c": 1,
+     "n": 21676,
+     "fail": 0,
+     "perSec": 2167.6,
+     "p50": 0.427,
+     "p95": 0.499,
+     "cpu_ms_per_op": {
+      "regsec": 0.0004,
+      "dmrsub": 0.2238,
+      "dmg": 0.0007,
+      "misc": 0.0004
+     },
+     "calls": {
+      "dmrsub:access->regsec": {
+       "n": 1,
+       "mean_ms": 0.884
+      }
+     },
+     "notified": 0
+    },
+    "DIS": {
+     "c": 1,
+     "n": 854,
+     "fail": 0,
+     "perSec": 85.4,
+     "p50": 1.101,
+     "p95": 81.678,
+     "cpu_ms_per_op": {
+      "regsec": 0.0097,
+      "dmrsub": 0.2963,
+      "dmg": 0.0113,
+      "misc": 1.1725
+     },
+     "calls": {
+      "misc:access->regsec": {
+       "n": 1,
+       "mean_ms": 0.479
+      },
+      "misc:query->dmr": {
+       "n": 854,
+       "mean_ms": 5.722
+      }
+     },
+     "notified": 0
+    },
+    "CIN": {
+     "c": 1,
+     "n": 6292,
+     "fail": 0,
+     "perSec": 629.2,
+     "p50": 0.577,
+     "p95": 2.068,
+     "cpu_ms_per_op": {
+      "regsec": 0.0013,
+      "dmrsub": 0.9584,
+      "dmg": 0.0015,
+      "misc": 0.0012
+     },
+     "calls": {
+      "dmrsub:access->regsec": {
+       "n": 1,
+       "mean_ms": 1.058
+      }
+     },
+     "notified": 6292
+    },
+    "REG": {
+     "c": 1,
+     "n": 4755,
+     "fail": 0,
+     "perSec": 475.5,
+     "p50": 0.567,
+     "p95": 0.982,
+     "cpu_ms_per_op": {
+      "regsec": 0.4228,
+      "dmrsub": 0.0013,
+      "dmg": 0.002,
+      "misc": 0.0018
+     },
+     "calls": {},
+     "notified": 0
+    }
+   }
+  },
+  {
+   "order": [
+    "RET",
+    "DIS",
+    "CIN",
+    "REG",
+    "CIN_nosub"
+   ],
+   "result": {
+    "RET": {
+     "c": 1,
+     "n": 21481,
+     "fail": 0,
+     "perSec": 2148.1,
+     "p50": 0.428,
+     "p95": 0.512,
+     "cpu_ms_per_op": {
+      "regsec": 0.0004,
+      "dmrsub": 0.232,
+      "dmg": 0.0005,
+      "misc": 0.0004
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "DIS": {
+     "c": 1,
+     "n": 1613,
+     "fail": 0,
+     "perSec": 161.3,
+     "p50": 0.981,
+     "p95": 61.159,
+     "cpu_ms_per_op": {
+      "regsec": 0.0055,
+      "dmrsub": 0.2548,
+      "dmg": 0.0097,
+      "misc": 0.6259
+     },
+     "calls": {
+      "misc:access->regsec": {
+       "n": 1,
+       "mean_ms": 0.745
+      },
+      "misc:query->dmr": {
+       "n": 1613,
+       "mean_ms": 3.176
+      }
+     },
+     "notified": 0
+    },
+    "CIN": {
+     "c": 1,
+     "n": 9506,
+     "fail": 0,
+     "perSec": 950.6,
+     "p50": 0.535,
+     "p95": 0.895,
+     "cpu_ms_per_op": {
+      "regsec": 0.0011,
+      "dmrsub": 0.6342,
+      "dmg": 0.0014,
+      "misc": 0.0011
+     },
+     "calls": {
+      "dmrsub:access->regsec": {
+       "n": 1,
+       "mean_ms": 0.728
+      }
+     },
+     "notified": 9506
+    },
+    "REG": {
+     "c": 1,
+     "n": 5533,
+     "fail": 0,
+     "perSec": 553.3,
+     "p50": 0.555,
+     "p95": 0.805,
+     "cpu_ms_per_op": {
+      "regsec": 0.365,
+      "dmrsub": 0.0013,
+      "dmg": 0.0025,
+      "misc": 0.0014
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "CIN_nosub": {
+     "c": 1,
+     "n": 16524,
+     "fail": 0,
+     "perSec": 1652.4,
+     "p50": 0.551,
+     "p95": 0.717,
+     "cpu_ms_per_op": {
+      "regsec": 0.0007,
+      "dmrsub": 0.3563,
+      "dmg": 0.0007,
+      "misc": 0.0005
+     },
+     "calls": {
+      "dmrsub:access->regsec": {
+       "n": 1,
+       "mean_ms": 0.83
+      }
+     },
+     "notified": 0
+    }
+   }
+  },
+  {
+   "order": [
+    "DIS",
+    "CIN",
+    "REG",
+    "CIN_nosub",
+    "RET"
+   ],
+   "result": {
+    "DIS": {
+     "c": 1,
+     "n": 1912,
+     "fail": 0,
+     "perSec": 191.2,
+     "p50": 0.944,
+     "p95": 50.396,
+     "cpu_ms_per_op": {
+      "regsec": 0.0044,
+      "dmrsub": 0.2494,
+      "dmg": 0.0147,
+      "misc": 0.5256
+     },
+     "calls": {
+      "misc:access->regsec": {
+       "n": 1,
+       "mean_ms": 0.599
+      },
+      "misc:query->dmr": {
+       "n": 1912,
+       "mean_ms": 2.874
+      }
+     },
+     "notified": 0
+    },
+    "CIN": {
+     "c": 1,
+     "n": 6805,
+     "fail": 0,
+     "perSec": 680.5,
+     "p50": 0.561,
+     "p95": 1.889,
+     "cpu_ms_per_op": {
+      "regsec": 0.0013,
+      "dmrsub": 0.8894,
+      "dmg": 0.0017,
+      "misc": 0.0012
+     },
+     "calls": {
+      "dmrsub:access->regsec": {
+       "n": 1,
+       "mean_ms": 0.691
+      }
+     },
+     "notified": 6805
+    },
+    "REG": {
+     "c": 1,
+     "n": 5625,
+     "fail": 0,
+     "perSec": 562.5,
+     "p50": 0.552,
+     "p95": 0.786,
+     "cpu_ms_per_op": {
+      "regsec": 0.3696,
+      "dmrsub": 0.0013,
+      "dmg": 0.0021,
+      "misc": 0.0013
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "CIN_nosub": {
+     "c": 1,
+     "n": 15913,
+     "fail": 0,
+     "perSec": 1591.3,
+     "p50": 0.562,
+     "p95": 0.767,
+     "cpu_ms_per_op": {
+      "regsec": 0.0006,
+      "dmrsub": 0.3728,
+      "dmg": 0.001,
+      "misc": 0.0005
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "RET": {
+     "c": 1,
+     "n": 21232,
+     "fail": 0,
+     "perSec": 2123.2,
+     "p50": 0.429,
+     "p95": 0.511,
+     "cpu_ms_per_op": {
+      "regsec": 0.0004,
+      "dmrsub": 0.2288,
+      "dmg": 0.0005,
+      "misc": 0.0004
+     },
+     "calls": {
+      "dmrsub:access->regsec": {
+       "n": 1,
+       "mean_ms": 0.555
+      }
+     },
+     "notified": 0
+    }
+   }
+  },
+  {
+   "order": [
+    "CIN",
+    "REG",
+    "CIN_nosub",
+    "RET",
+    "DIS"
+   ],
+   "result": {
+    "CIN": {
+     "c": 1,
+     "n": 9263,
+     "fail": 0,
+     "perSec": 926.3,
+     "p50": 0.534,
+     "p95": 1.17,
+     "cpu_ms_per_op": {
+      "regsec": 0.0009,
+      "dmrsub": 0.6503,
+      "dmg": 0.0017,
+      "misc": 0.0008
+     },
+     "calls": {},
+     "notified": 9263
+    },
+    "REG": {
+     "c": 1,
+     "n": 5619,
+     "fail": 0,
+     "perSec": 561.9,
+     "p50": 0.559,
+     "p95": 0.782,
+     "cpu_ms_per_op": {
+      "regsec": 0.3604,
+      "dmrsub": 0.0012,
+      "dmg": 0.0016,
+      "misc": 0.0013
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "CIN_nosub": {
+     "c": 1,
+     "n": 17689,
+     "fail": 0,
+     "perSec": 1768.9,
+     "p50": 0.532,
+     "p95": 0.673,
+     "cpu_ms_per_op": {
+      "regsec": 0.0005,
+      "dmrsub": 0.3257,
+      "dmg": 0.0005,
+      "misc": 0.0004
+     },
+     "calls": {
+      "dmrsub:access->regsec": {
+       "n": 1,
+       "mean_ms": 0.621
+      }
+     },
+     "notified": 0
+    },
+    "RET": {
+     "c": 1,
+     "n": 21306,
+     "fail": 0,
+     "perSec": 2130.6,
+     "p50": 0.431,
+     "p95": 0.51,
+     "cpu_ms_per_op": {
+      "regsec": 0.0004,
+      "dmrsub": 0.2313,
+      "dmg": 0.0004,
+      "misc": 0.0003
+     },
+     "calls": {},
+     "notified": 0
+    },
+    "DIS": {
+     "c": 1,
+     "n": 1903,
+     "fail": 0,
+     "perSec": 190.3,
+     "p50": 0.967,
+     "p95": 61.241,
+     "cpu_ms_per_op": {
+      "regsec": 0.0066,
+      "dmrsub": 0.2488,
+      "dmg": 0.0046,
+      "misc": 0.5314
+     },
+     "calls": {
+      "misc:access->regsec": {
+       "n": 1,
+       "mean_ms": 0.574
+      },
+      "misc:query->dmr": {
+       "n": 1903,
+       "mean_ms": 2.639
+      }
+     },
+     "notified": 0
+    }
+   }
+  }
+ ]
+}

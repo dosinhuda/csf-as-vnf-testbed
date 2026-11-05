@@ -1,0 +1,1 @@
+{"role":"dmr","m":{"role":"mono","t":1793147657298,"ops":{"DEREG":4,"REG":131,"CNT":4,"SUB":4,"NOTIFY_SENT":9318,"RET":300,"CIN":9314,"DIS":22},"calls":{},"cpu_ms":14923.871,"rss_mb":70.421875,"served":{"n":0,"p50":0,"p95":0,"p99":0},"lag":{"n":0,"p50":0,"p95":0}}}

@@ -1,0 +1,2 @@
+N                           CPU
+cse-mono-68d6b4d68c-dk8pw   1
