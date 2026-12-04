@@ -10,7 +10,7 @@ const R = path.join(__dirname, '..', 'results');
 const V = path.join(R, 'testbed-vong2');
 const A = JSON.parse(fs.readFileSync(path.join(V, 'aggregate-vong2.json'), 'utf8'));
 const OOS = JSON.parse(fs.readFileSync(path.join(V, 'calibration-vong2-oos.json'), 'utf8'));
-const OUT = path.join(R, 'fig-v5'); fs.mkdirSync(OUT, { recursive: true });
+const OUT = path.join(R, process.env.FIG || 'fig-v5'); fs.mkdirSync(OUT, { recursive: true });
 const CFGS = ['B0', 'B3', 'B2', 'P'];
 const COL = { B0: '#2a78d6', B3: '#7c5cc4', B2: '#1baf7a', P: '#eda100' };
 const INK = '#1f1f1e', INK2 = '#4a4945', GRID = '#e4e3df', FONT = 'Helvetica, Arial, sans-serif';

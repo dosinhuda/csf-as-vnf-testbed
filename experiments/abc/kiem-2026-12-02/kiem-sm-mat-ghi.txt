@@ -1,0 +1,20 @@
+SM-B3-r1 CIN201 1429 replay 852 cin mới 358 mất ghi 363 theo giờ ready | trước t0 693 CIN sau 31.4s 356 | NOTIFY thiếu 359
+SM-B3-r2 CIN201 1478 replay 860 cin mới 339 mất ghi 387 theo giờ ready | trước t0 728 CIN sau 31.4s 345 | NOTIFY thiếu 339
+SM-B3-r3 CIN201 1369 replay 819 cin mới 334 mất ghi 336 theo giờ ready | trước t0 686 CIN sau 31.4s 330 | NOTIFY thiếu 334
+SM-B3-r4 CIN201 1442 replay 851 cin mới 359 mất ghi 347 theo giờ ready | trước t0 708 CIN sau 31.4s 353 | NOTIFY thiếu 359
+SM-B3-r5 CIN201 1407 replay 852 cin mới 306 mất ghi 360 theo giờ ready | trước t0 730 CIN sau 31.4s 305 | NOTIFY thiếu 306
+SM-P-dmr-r1 CIN201 1513 replay 790 cin mới 367 mất ghi 360 theo replay | trước t0 765 CIN sau 31.4s 371 | NOTIFY thiếu 0
+SM-P-dmr-r2 CIN201 1413 replay 745 cin mới 314 mất ghi 358 theo replay | trước t0 730 CIN sau 31.4s 322 | NOTIFY thiếu 1
+SM-P-dmr-r3 CIN201 1391 replay 695 cin mới 339 mất ghi 361 theo replay | trước t0 674 CIN sau 31.4s 339 | NOTIFY thiếu 0
+SM-P-dmr-r4 CIN201 1470 replay 775 cin mới 336 mất ghi 363 theo replay | trước t0 760 CIN sau 31.4s 337 | NOTIFY thiếu 0
+SM-P-dmr-r5 CIN201 1498 replay 759 cin mới 398 mất ghi 345 theo replay | trước t0 737 CIN sau 31.4s 379 | NOTIFY thiếu 0
+SM-P-misc-r1 DIS sau chuyển 23 sau 32s 14 pod mới 22
+SM-P-misc-r2 DIS sau chuyển 23 sau 32s 16 pod mới 22
+SM-P-misc-r3 DIS sau chuyển 19 sau 32s 14 pod mới 16
+SM-P-misc-r4 DIS sau chuyển 20 sau 32s 12 pod mới 20
+SM-P-misc-r5 DIS sau chuyển 31 sau 32s 15 pod mới 23
+SM-Q-dmrsub-r1 CIN201 1422 replay 730 cin mới 333 mất ghi 367 theo replay | trước t0 704 CIN sau 31.4s 336 | NOTIFY thiếu 333
+SM-Q-dmrsub-r2 CIN201 1555 replay 812 cin mới 383 mất ghi 368 theo replay | trước t0 796 CIN sau 31.4s 385 | NOTIFY thiếu 383
+SM-Q-dmrsub-r3 CIN201 1483 replay 731 cin mới 355 mất ghi 405 theo replay | trước t0 713 CIN sau 31.4s 357 | NOTIFY thiếu 355
+SM-Q-dmrsub-r4 CIN201 1447 replay 755 cin mới 377 mất ghi 323 theo replay | trước t0 733 CIN sau 31.4s 360 | NOTIFY thiếu 377
+SM-Q-dmrsub-r5 CIN201 1400 replay 724 cin mới 314 mất ghi 370 theo replay | trước t0 703 CIN sau 31.4s 320 | NOTIFY thiếu 314

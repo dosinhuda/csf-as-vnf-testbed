@@ -1,0 +1,78 @@
+SM-B3-r1 n 1582 het 60.0 loi [] max30 12.469 DIS max 13.281 CIN 35.3
+SM-B3-r2 n 1568 het 59.9 loi [] max30 9.465 DIS max 12.113 CIN 34.0
+SM-B3-r3 n 1463 het 60.0 loi [] max30 9.867 REG max 11.736 CIN 33.1
+SM-B3-r4 n 1558 het 60.0 loi [] max30 9.105 DIS max 12.751 CIN 35.4
+SM-B3-r5 n 1483 het 59.9 loi [] max30 13.0 NOTIFY max 13.3 CIN 54.7
+SM-P-dmr-r1 n 1947 het 60.0 loi [] max30 14.0 NOTIFY max 162.0 NOTIFY 31.9
+SM-P-dmr-r2 n 1780 het 60.0 loi [] max30 73.0 NOTIFY max 74.0 NOTIFY 31.9
+SM-P-dmr-r3 n 1853 het 60.2 loi [] max30 14.566 DIS max 58.0 NOTIFY 59.7
+SM-P-dmr-r4 n 1859 het 59.9 loi [('CIN', 't2', '0', -1, 31.4), ('RET', 't1', '0', -1, 31.4)] max30 70.0 NOTIFY max 78.0 NOTIFY 31.5
+SM-P-dmr-r5 n 1968 het 60.0 loi [] max30 94.0 NOTIFY max 94.0 NOTIFY 12.7
+SM-P-misc-r1 n 1917 het 60.0 loi [] max30 314.526 DIS max 314.526 DIS 5.7
+SM-P-misc-r2 n 1966 het 60.1 loi [] max30 262.419 DIS max 262.419 DIS 7.3
+SM-P-misc-r3 n 1818 het 60.0 loi [] max30 296.316 DIS max 296.316 DIS 6.7
+SM-P-misc-r4 n 1911 het 60.0 loi [] max30 301.372 DIS max 301.372 DIS 6.7
+SM-P-misc-r5 n 1769 het 60.0 loi [] max30 308.619 DIS max 308.619 DIS 10.5
+SM-Q-dmrsub-r1 n 1553 het 60.0 loi [] max30 15.084 DIS max 34.632 RET 31.8
+SM-Q-dmrsub-r2 n 1568 het 60.0 loi [] max30 11.0 NOTIFY max 39.032 RET 31.7
+SM-Q-dmrsub-r3 n 1612 het 59.9 loi [] max30 14.756 DIS max 35.38 CIN 31.7
+SM-Q-dmrsub-r4 n 1500 het 60.1 loi [] max30 40.201 CIN max 40.201 CIN 14.6
+SM-Q-dmrsub-r5 n 1535 het 60.0 loi [] max30 12.27 DIS max 32.444 RET 31.9
+SM-P-dmr-r3-failed-1 n 1887 het 60.0 loi [('CIN', 't2', '0', -1, 32.3)] max30 61.0 NOTIFY max 61.0 NOTIFY 19.2
+SM-B3 loi 0 n 7654 {'REG': (9.9, 11.82), 'CIN': (12.6, 13.3), 'RET': (9.2, 12.039), 'DIS': (9.4, 12.469), 'NOTIFY': (10.4, 13.0)} max30 lon nhat 13.0
+SM-P-dmr loi 2 n 9407 {'REG': (6.4, 8.552), 'CIN': (67.6, 110.132), 'RET': (33.4, 71.699), 'DIS': (15.7, 25.012), 'NOTIFY': (93.2, 162.0)} max30 lon nhat 94.0
+SM-P-misc loi 0 n 9381 {'REG': (7.5, 11.965), 'CIN': (42.8, 65.121), 'RET': (25.7, 47.672), 'DIS': (296.7, 314.526), 'NOTIFY': (53.4, 67.0)} max30 lon nhat 314.526
+SM-Q-dmrsub loi 0 n 7768 {'REG': (8.6, 11.611), 'CIN': (24.6, 40.201), 'RET': (24.9, 39.032), 'DIS': (12.4, 15.084), 'NOTIFY': (9.8, 12.0)} max30 lon nhat 40.201
+--- CIN 201 so với NOTIFY
+SM-B3-r1 CIN 1429 NOTIFY 1070
+SM-B3-r2 CIN 1478 NOTIFY 1139
+SM-B3-r3 CIN 1369 NOTIFY 1035
+SM-B3-r4 CIN 1442 NOTIFY 1083
+SM-B3-r5 CIN 1407 NOTIFY 1101
+SM-P-dmr-r2 CIN 1413 NOTIFY 1412
+SM-Q-dmrsub-r1 CIN 1422 NOTIFY 1089
+SM-Q-dmrsub-r2 CIN 1555 NOTIFY 1172
+SM-Q-dmrsub-r3 CIN 1483 NOTIFY 1128
+SM-Q-dmrsub-r4 CIN 1447 NOTIFY 1070
+SM-Q-dmrsub-r5 CIN 1400 NOTIFY 1086
+--- S7 toàn lượt
+S7-B0-r1 n 5604 loi 20 sau50s 17 sau95s [] DNL [(('CIN', '0'), 11), (('REG', '0'), 3), (('RET', '404'), 3), (('RET', '0'), 2)]
+S7-B0-r10 n 5494 loi 28 sau50s 25 sau95s [] DNL [(('CIN', '0'), 17), (('REG', '0'), 5), (('RET', '0'), 3), (('RET', '404'), 3)]
+S7-B0-r2 n 5618 loi 24 sau50s 23 sau95s [] DNL [(('CIN', '0'), 13), (('RET', '0'), 8), (('REG', '0'), 2), (('RET', '404'), 1)]
+S7-B0-r3 n 5566 loi 29 sau50s 29 sau95s [] DNL [(('CIN', '0'), 16), (('RET', '0'), 9), (('REG', '0'), 4)]
+S7-B0-r4 n 5386 loi 25 sau50s 24 sau95s [] DNL [(('CIN', '0'), 13), (('RET', '0'), 9), (('REG', '0'), 2), (('RET', '404'), 1)]
+S7-B0-r5 n 5653 loi 27 sau50s 24 sau95s [] DNL [(('CIN', '0'), 19), (('RET', '404'), 3), (('RET', '0'), 3), (('REG', '0'), 2)]
+S7-B0-r6 n 5691 loi 14 sau50s 14 sau95s [] DNL [(('RET', '0'), 8), (('CIN', '0'), 5), (('REG', '0'), 1)]
+S7-B0-r7 n 5534 loi 16 sau50s 14 sau95s [] DNL [(('CIN', '0'), 8), (('RET', '0'), 5), (('RET', '404'), 2), (('REG', '0'), 1)]
+S7-B0-r8 n 5594 loi 20 sau50s 20 sau95s [] DNL [(('CIN', '0'), 13), (('RET', '0'), 4), (('REG', '0'), 3)]
+S7-B0-r9 n 5468 loi 43 sau50s 41 sau95s [] DNL [(('CIN', '0'), 25), (('RET', '0'), 9), (('REG', '0'), 7), (('RET', '404'), 2)]
+S7-B2-r1 n 5624 loi 0 sau50s 0 sau95s [] DNL []
+S7-B2-r10 n 5532 loi 0 sau50s 0 sau95s [] DNL []
+S7-B2-r2 n 5773 loi 2 sau50s 0 sau95s [] DNL [(('RET', '404'), 2)]
+S7-B2-r3 n 5721 loi 3 sau50s 0 sau95s [] DNL [(('RET', '404'), 3)]
+S7-B2-r4 n 5639 loi 6 sau50s 0 sau95s [] DNL [(('RET', '404'), 6)]
+S7-B2-r5 n 5683 loi 5 sau50s 0 sau95s [] DNL [(('RET', '404'), 5)]
+S7-B2-r6 n 5441 loi 1 sau50s 0 sau95s [] DNL [(('RET', '404'), 1)]
+S7-B2-r7 n 5563 loi 2 sau50s 0 sau95s [] DNL [(('RET', '404'), 2)]
+S7-B2-r8 n 5638 loi 1 sau50s 0 sau95s [] DNL [(('RET', '404'), 1)]
+S7-B2-r9 n 5577 loi 2 sau50s 0 sau95s [] DNL [(('RET', '404'), 2)]
+S7-B3-r1 n 5544 loi 17 sau50s 16 sau95s [] DNL [(('CIN', '0'), 12), (('RET', '0'), 3), (('REG', '0'), 1), (('RET', '404'), 1)]
+S7-B3-r10 n 5648 loi 29 sau50s 26 sau95s [] DNL [(('CIN', '0'), 18), (('RET', '0'), 7), (('RET', '404'), 3), (('DIS', '0'), 1)]
+S7-B3-r2 n 5715 loi 14 sau50s 14 sau95s [] DNL [(('CIN', '0'), 6), (('RET', '0'), 5), (('REG', '0'), 3)]
+S7-B3-r3 n 5703 loi 18 sau50s 17 sau95s [] DNL [(('CIN', '0'), 11), (('RET', '0'), 4), (('REG', '0'), 1), (('RET', '404'), 1)]
+S7-B3-r4 n 5550 loi 18 sau50s 18 sau95s [] DNL [(('CIN', '0'), 9), (('RET', '0'), 8), (('REG', '0'), 1)]
+S7-B3-r5 n 5400 loi 19 sau50s 19 sau95s [] DNL [(('CIN', '0'), 10), (('RET', '0'), 4), (('REG', '0'), 4), (('DIS', '0'), 1)]
+S7-B3-r6 n 5567 loi 20 sau50s 20 sau95s [] DNL [(('RET', '0'), 9), (('CIN', '0'), 8), (('REG', '0'), 2), (('DIS', '0'), 1)]
+S7-B3-r7 n 5555 loi 17 sau50s 15 sau95s [] DNL [(('CIN', '0'), 10), (('RET', '0'), 2), (('RET', '404'), 2), (('REG', '0'), 2)]
+S7-B3-r8 n 5800 loi 19 sau50s 16 sau95s [] DNL [(('CIN', '0'), 6), (('RET', '0'), 5), (('REG', '0'), 4), (('RET', '404'), 3)]
+S7-B3-r9 n 5668 loi 24 sau50s 22 sau95s [] DNL [(('CIN', '0'), 12), (('RET', '0'), 7), (('REG', '0'), 3), (('RET', '404'), 2)]
+S7-P-r1 n 5614 loi 1 sau50s 0 sau95s [] DNL [(('RET', '404'), 1)]
+S7-P-r10 n 5612 loi 0 sau50s 0 sau95s [] DNL []
+S7-P-r2 n 5465 loi 4 sau50s 0 sau95s [] DNL [(('RET', '404'), 4)]
+S7-P-r3 n 5488 loi 1 sau50s 0 sau95s [] DNL [(('RET', '404'), 1)]
+S7-P-r4 n 5830 loi 2 sau50s 0 sau95s [] DNL [(('RET', '404'), 2)]
+S7-P-r5 n 5624 loi 3 sau50s 1 sau95s [('REG', 't1', '0', 113.4)] DNL [(('RET', '404'), 2), (('REG', '0'), 1)]
+S7-P-r6 n 5940 loi 1 sau50s 0 sau95s [] DNL [(('RET', '404'), 1)]
+S7-P-r7 n 5673 loi 2 sau50s 0 sau95s [] DNL [(('RET', '404'), 2)]
+S7-P-r8 n 5435 loi 4 sau50s 0 sau95s [] DNL [(('RET', '404'), 4)]
+S7-P-r9 n 5448 loi 3 sau50s 0 sau95s [] DNL [(('RET', '404'), 3)]

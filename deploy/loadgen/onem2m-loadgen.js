@@ -20,6 +20,11 @@
 //   [--announce]        # bài báo 1: khai báo đợt tải trước trong activityPatternElements (ape) của AE:
 //                       # lịch "sce" 7 trường theo UTC (TS-0004 bảng 7.4.9.1-4) và dsi = byte nội dung dự kiến mỗi cửa sổ
 //   [--hint-shift 5]    # gợi ý sai: lịch khai báo lệch so với tải thật (giây, dương là khai muộn)
+//   [--replay t3.json]  # bài báo 1 bản 3.0: phát lại vết thật: mảng thời điểm (giây kể từ t0) gửi CIN, thay vòng Poisson của CIN
+//   [--decl-rate 19.2]  # tốc độ CIN (yêu cầu/giây) dùng để tính dsi khai báo, thay RATE.CIN x SCALE (dùng với --replay)
+//   [--dsi-scale 1.5]   # bài báo 1 vòng 2: dsi khai báo bằng dsi đúng nhân hệ số này (khai thừa, khai thiếu, gian lận)
+//   [--size 1024]       # bài báo 1 vòng 2: nội dung mỗi CIN dài đúng số byte này (mặc định chuỗi ts=<13 chữ số>, 16 byte)
+//   [--late-subs 4:20]  # bài báo 1 vòng 2: thêm 4 subscription ở giây 20, sau lần đọc khai báo trước đợt tải (fan-out đổi giữa chừng)
 // CSV: t_send_ms,op,tenant,latency_ms (-1 nếu lỗi),status
 // Viết cho Node 12 trở lên.
 'use strict';
@@ -37,8 +42,11 @@ const RATE = { CIN: 50, RET: 20, REG: 1, DIS: 2 };
 // --rates CIN=3,RET=1.2,REG=0.5,DIS=0.1 đặt tốc độ từng thao tác (yêu cầu/giây), trước khi nhân --scale.
 if (a.rates) a.rates.split(',').forEach(kv => { const [k, v] = kv.split('='); RATE[k] = +v; });
 const NPORT = +(a['notify-port'] || 9000);
+const SIZE = +(a.size || 16);
 const out = fs.createWriteStream(a.out || `${TEN}.csv`); out.write('t_send_ms,op,tenant,latency_ms,status\n');
-const agent = new http.Agent({ keepAlive: !a['no-keepalive'], maxSockets: 256, localAddress: BIND });
+// --tls (bài 2, vòng sửa REVIEW_P2): gửi HTTPS tới ingress (chứng chỉ tự ký, không kiểm); máy chủ nhận thông báo vẫn là HTTP.
+const CLI = a.tls ? require('https') : http;
+const agent = new CLI.Agent({ keepAlive: !a['no-keepalive'], maxSockets: 256, localAddress: BIND, rejectUnauthorized: false });
 let rid = 0, lastBody = '', cntRi = '';
 
 function req(group, method, path, ty, body, origin, base) {
@@ -49,7 +57,7 @@ function req(group, method, path, ty, body, origin, base) {
     if (data) { h['Content-Type'] = `application/json;ty=${ty}`; h['Content-Length'] = Buffer.byteLength(data); }
     let done = false;
     const fin = (ms, st) => { if (!done) { done = true; res({ ms, st }); } };
-    const r = http.request({ host: HOST, port: PORT[group], path: (base || '/cse-in') + path, method, headers: h, agent }, resp => {
+    const r = CLI.request({ host: HOST, port: PORT[group], path: (base || '/cse-in') + path, method, headers: h, agent }, resp => {
       let b = ''; resp.on('data', d => { if (b.length < 4096) b += d; });
       resp.on('end', () => { done || (lastBody = b); fin(Number(process.hrtime.bigint() - t0) / 1e6, resp.statusCode); });
     });
@@ -72,7 +80,7 @@ http.createServer((rq, rs) => {
 
 const AE = `ae-${TEN}`;
 const ops = {
-  CIN: () => req('dmr', 'POST', `/${AE}/data`, 4, { 'm2m:cin': { con: `ts=${Date.now()}`, cnf: 'text/plain:0' } }),
+  CIN: () => { const c = `ts=${Date.now()}`; return req('dmr', 'POST', `/${AE}/data`, 4, { 'm2m:cin': { con: SIZE > c.length ? c + 'x'.repeat(SIZE - c.length) : c, cnf: 'text/plain:0' } }); },
   // OM2M: '/cse-ri' được CNF đổi thành '/~/in-cse', tức địa chỉ theo ID tài nguyên.
   RET: () => cntRi ? req('dmr', 'GET', `/${cntRi}/la`, null, null, null, '/cse-ri') : req('dmr', 'GET', `/${AE}/data/la`),
   // Mỗi lần đăng ký là một thiết bị mới, với originator riêng.
@@ -109,6 +117,8 @@ const ops = {
     const loop = () => { if (Date.now() > end) return; const t = Date.now(); if (Math.random() < mult(t, op) / BM) ops[op]().then(x => log(op, t, x)); setTimeout(loop, -Math.log(1 - Math.random()) * 1000 / lam); };
     setTimeout(loop, -Math.log(1 - Math.random()) * 1000 / lam);
   }
+  // Phát lại vết thật (--replay): mỗi thời điểm trong tệp là một CIN, gửi vòng hở đúng lúc.
+  if (a.replay) { const offs = JSON.parse(fs.readFileSync(a.replay, 'utf8')); for (const o of offs) { const at = t0 + o * 1000; if (at > end) continue; setTimeout(() => { const t = Date.now(); ops.CIN().then(x => log('CIN', t, x)); }, Math.max(0, at - Date.now())); } }
   // Dồn tải: các luồng vòng kín tạo CIN liên tục, ghi là CINF để tách khỏi CIN danh định.
   if (a.flood) {
     const from = t0 + 1000 * +(a['flood-from'] || 10);
@@ -121,12 +131,16 @@ const ops = {
     const fire = () => { if (Date.now() > end) return; const t = Date.now(); (op === 'DIS' ? ops.DIS(lim) : ops.CIN()).then(x => log(op + 'F', t, x)); setTimeout(fire, -Math.log(1 - Math.random()) * 1000 / lam); };
     setTimeout(fire, Math.max(0, from - Date.now()));
   }
+  if (a['late-subs']) {
+    const [N, AT] = String(a['late-subs']).split(':').map(Number);
+    setTimeout(async () => { for (let i = 0; i < N; i++) await req('sub', 'POST', `/${AE}/data`, 23, { 'm2m:sub': { rn: 'late' + i, nu: [`http://${BIND}:${NPORT}`], enc: { net: [3] }, nct: 1 } }); }, Math.max(0, t0 + AT * 1000 - Date.now()));
+  }
   // Cập nhật phần mềm: N lượt tải song song, mỗi lượt có thời hạn 120 giây.
   if (a.update) {
     const [N, SIZE, FROM] = a.update.split(':').map(Number);
     const dl = () => new Promise(res => {
       const t = Date.now(); let got = 0;
-      const r = http.request({ host: HOST, port: PORT.dmg, path: `/cse-in/fw/${SIZE}`, method: 'GET', agent,
+      const r = CLI.request({ host: HOST, port: PORT.dmg, path: `/cse-in/fw/${SIZE}`, method: 'GET', agent,
         headers: { 'X-M2M-Origin': `C${TEN}-lg`, 'X-M2M-RI': `${TEN}-${++rid}`, 'X-M2M-RVI': '3' } }, resp => {
         resp.on('data', d => { got += d.length; });
         resp.on('end', () => { log('FW', t, { ms: got === SIZE ? Date.now() - t : -1, st: resp.statusCode }); res(); });
@@ -143,7 +157,7 @@ const ops = {
 // thành các dòng "giây phút giờ ngày tháng thứ năm" (UTC). dsi là số byte nội dung CIN dự kiến trong mỗi cửa sổ:
 // tốc độ CIN trong cửa sổ x độ dài cửa sổ x kích thước nội dung (chuỗi "ts=<13 chữ số>", 16 byte).
 function announce(t0) {
-  const CS = 16, shift = 1000 * +(a['hint-shift'] || 0), base = RATE.CIN * SCALE;
+  const CS = SIZE, shift = 1000 * +(a['hint-shift'] || 0), base = a['decl-rate'] ? +a['decl-rate'] : RATE.CIN * SCALE, K = +(a['dsi-scale'] || 1);
   if (a.window) {
     const [F, T, M] = a.window.split(':').map(Number);
     const from = t0 + F * 1000 + shift, to = t0 + T * 1000 + shift;
@@ -154,12 +168,12 @@ function announce(t0) {
       const d = new Date(m);
       sce.push(`${s0}-${s1} ${d.getUTCMinutes()} ${d.getUTCHours()} ${d.getUTCDate()} ${d.getUTCMonth() + 1} * ${d.getUTCFullYear()}`);
     }
-    return [{ se: { sce }, dsi: Math.round(base * M * (T - F) * CS) }];
+    return [{ se: { sce }, dsi: Math.round(base * M * (T - F) * CS * K) }];
   }
   if (a.burst) {   // tải dồn dập quanh mỗi bội số của P giây theo đồng hồ (giống mult() ở trên), làm tròn theo giây
     const [P, W, M] = a.burst.split(':').map(Number); const secs = [];
     for (let s = 0; s < 60; s++) { const ph = ((s * 1000 - shift) % (P * 1000) + P * 1000) % (P * 1000); if (ph < W * 500 || ph >= P * 1000 - W * 500) secs.push(s); }
-    return [{ se: { sce: [`${secs.join(',')} * * * * * *`] }, dsi: Math.round(base * M * W * CS) }];
+    return [{ se: { sce: [`${secs.join(',')} * * * * * *`] }, dsi: Math.round(base * M * W * CS * K) }];
   }
   return null;
 }

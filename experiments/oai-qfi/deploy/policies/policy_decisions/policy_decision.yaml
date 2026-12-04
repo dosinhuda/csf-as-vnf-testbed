@@ -1,0 +1,10 @@
+decision_csf_ue:
+  supi_imsi: "208950000000038"
+  pcc_rules:
+    - csf-default
+    - csf-class0a
+    - csf-class0b
+    - csf-class1
+    - csf-class2
+    - csf-class3
+    - csf-class3n

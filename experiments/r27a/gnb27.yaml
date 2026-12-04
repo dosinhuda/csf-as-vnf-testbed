@@ -1,0 +1,19 @@
+# R27A (bài 3): gNB trên lab2, nối tới AMF của SD-Core trên lab (10.250.0.1 qua tuyến lab2 -> 192.168.1.36).
+# Như gNB trên lab (custom-gnb.yaml của Aether OnRamp), chỉ đổi địa chỉ và nci để không trùng gNB của lab.
+# linkIp (tín hiệu vô tuyến mô phỏng RLS) đặt ở cổng cầu uenet27 10.253.0.1: UE nhận dải 192.168.0.0/16 trên uesimtun0, nếu gNB ở 192.168.1.25 thì gói RLS đi vào đường hầm và UE mất sóng sau 2 s (thử 04/12/2026).
+# gtpIp 10.250.0.25 (địa chỉ mượn trong dải RAN của UPF, 10.250.0.0/24 suy từ aether0 của lab): UPF gửi GTP về dải này qua 192.168.252.1 (lab); lab chuyển 10.250.0.25 sang lab2 (goc.sh), lab2 gắn nó vào lo (lab2.sh). Địa chỉ ngoài dải này UPF bỏ, kể cả trong dải access (thử 04/12/2026).
+mcc: '001'
+mnc: '01'
+nci: '0x000000020'
+idLength: 32
+tac: 1
+linkIp: 10.253.0.1
+ngapIp: 192.168.1.25
+gtpIp: 10.250.0.25
+amfConfigs:
+  - address: 10.250.0.1
+    port: 38412
+slices:
+  - sst: 0x1
+    sd: 0x010203
+ignoreStreamIds: true

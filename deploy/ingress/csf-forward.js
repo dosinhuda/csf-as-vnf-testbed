@@ -33,7 +33,9 @@ function mapPath(p) {
   return p;
 }
 
-http.createServer((req, res) => {
+// TLS_CERT, TLS_KEY (bài 2, vòng sửa REVIEW_P2): nếu có thì nhận HTTPS từ UE; chiều tới CSE vẫn là HTTP.
+const mkServer = h => process.env.TLS_CERT ? require('https').createServer({ cert: require('fs').readFileSync(process.env.TLS_CERT), key: require('fs').readFileSync(process.env.TLS_KEY) }, h) : http.createServer(h);
+mkServer((req, res) => {
   n++;
   const t0 = Date.now();
   let upB = 0;

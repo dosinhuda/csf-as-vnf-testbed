@@ -1,0 +1,49 @@
+csf-qos-class0:
+  5qi: 5
+  maxbrUl: 20 Mbps
+  maxbrDl: 20 Mbps
+  arp:
+    priorityLevel: 1
+    preemptCap: NOT_PREEMPT
+    preemptVuln: NOT_PREEMPTABLE
+  priorityLevel: 10
+
+csf-qos-class1:
+  5qi: 8
+  maxbrUl: 10 Mbps
+  maxbrDl: 10 Mbps
+  arp:
+    priorityLevel: 8
+    preemptCap: NOT_PREEMPT
+    preemptVuln: PREEMPTABLE
+  priorityLevel: 80
+
+csf-qos-class2:
+  5qi: 3
+  maxbrUl: 20 Mbps
+  maxbrDl: 20 Mbps
+  gbrUl: 5 Mbps
+  gbrDl: 5 Mbps
+  arp:
+    priorityLevel: 2
+    preemptCap: MAY_PREEMPT
+    preemptVuln: NOT_PREEMPTABLE
+  priorityLevel: 30
+
+csf-qos-class3:
+  5qi: 9
+  maxbrUl: 2 Mbps
+  maxbrDl: 2 Mbps
+  arp:
+    priorityLevel: 9
+    preemptCap: NOT_PREEMPT
+    preemptVuln: PREEMPTABLE
+  priorityLevel: 90
+
+csf-qos-default:
+  5qi: 6
+  arp:
+    priorityLevel: 9
+    preemptCap: NOT_PREEMPT
+    preemptVuln: PREEMPTABLE
+  priorityLevel: 60

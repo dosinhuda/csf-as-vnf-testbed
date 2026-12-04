@@ -78,15 +78,19 @@ function runStats(sc, rows, dir) {
 }
 // Thư mục ...-failed-1 có khi chỉ bước phân tích của run-exp2.sh lỗi (analyze.js tràn ngăn xếp với tệp t0 lớn ở S2):
 // số liệu thô vẫn đủ, nên dùng lần thử đầu khi không có thư mục sạch.
+// Danh sách loại trừ (2026-12-01): lượt có thiết lập không trả 201 (tiêu chí không phụ thuộc kết quả), thay bằng lần thử kế.
+// S2-B2-r1 lần 1: t0, t1 có AE 0, CNT 403. Lần 2 thiết lập đủ 4 tenant. Thư mục gốc giữ nguyên. --khong-loai-tru: cách cũ.
+const THAY = process.argv.includes('--khong-loai-tru') ? {} : { 'S2-B2-r1-failed-1': 'S2-B2-r1-failed-2' };
 const all = fs.readdirSync(D), runs = [];
 for (const d of all) {
   const m = d.match(/^(S[1-8]-(?:B0|B2|B3|P|B3e|B3c|Pe|Ph)-r\d+)(-failed-1)?$/); if (!m) continue;
   if (m[2] && all.includes(m[1])) continue;
-  runs.push(d);
+  if (THAY[d] && !all.includes(THAY[d])) throw new Error('thiếu ' + THAY[d]);
+  runs.push(THAY[d] || d);
 }
 const per = {};
 for (const d of runs) {
-  const [sc, cfg] = d.split('-'); const name = d.replace(/-failed-1$/, ''); const rows = readRun(path.join(D, d)); if (!rows.length) continue;
+  const [sc, cfg] = d.split('-'); const name = d.replace(/-failed-[12]$/, ''); const rows = readRun(path.join(D, d)); if (!rows.length) continue;
   const st = runStats(sc, rows, path.join(D, d));
   const ctl = path.join(D, d, 'ctrl.jsonl');
   if (fs.existsSync(ctl)) {

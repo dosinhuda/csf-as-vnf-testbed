@@ -1,0 +1,74 @@
+configmap/csf-cse-code-r27 created
+21:04:23 THU-S1-B3-a MODE=mono FABRIC=on
+21:09:16 THU-S1-P-a MODE=split FABRIC=on
+21:14:12 đợi tệp CHAY
+21:14:32 S1-B3-r1 MODE=mono FABRIC=on LOADX=1 UL_SCALE=1
+21:19:25 S1-P-r1 MODE=split FABRIC=on LOADX=1 UL_SCALE=1
+21:24:22 L2-B3-r1 MODE=mono FABRIC=on LOADX=2 UL_SCALE=1
+21:29:16 L2-P-r1 MODE=split FABRIC=on LOADX=2 UL_SCALE=1
+21:34:14 L4u-B3-r1 MODE=mono FABRIC=on LOADX=4 UL_SCALE=30
+21:39:08 L4u-P-r1 MODE=split FABRIC=on LOADX=4 UL_SCALE=30
+21:44:02 L8u-B3-r1 MODE=mono FABRIC=on LOADX=8 UL_SCALE=30
+21:48:56 L8u-P-r1 MODE=split FABRIC=on LOADX=8 UL_SCALE=30
+21:53:51 vòng 1: số thư mục 8
+21:53:51 S1-P-r2 MODE=split FABRIC=on LOADX=1 UL_SCALE=1
+21:58:46 S1-B3-r2 MODE=mono FABRIC=on LOADX=1 UL_SCALE=1
+22:03:40 S1-B3nguoi-r2 MODE=mono FABRIC=on LOADX=1 UL_SCALE=1 WARM=0
+22:07:21 L2-P-r2 MODE=split FABRIC=on LOADX=2 UL_SCALE=1
+22:12:16 L2-B3-r2 MODE=mono FABRIC=on LOADX=2 UL_SCALE=1
+22:17:10 L4u-P-r2 MODE=split FABRIC=on LOADX=4 UL_SCALE=30
+22:22:05 L4u-B3-r2 MODE=mono FABRIC=on LOADX=4 UL_SCALE=30
+22:27:00 L8u-P-r2 MODE=split FABRIC=on LOADX=8 UL_SCALE=30
+22:31:56 L8u-B3-r2 MODE=mono FABRIC=on LOADX=8 UL_SCALE=30
+22:36:50 L8u-B3nguoi-r2 MODE=mono FABRIC=on LOADX=8 UL_SCALE=30 WARM=0
+22:40:32 vòng 2: số thư mục 18
+22:40:32 S1-B3-r3 MODE=mono FABRIC=on LOADX=1 UL_SCALE=1
+22:45:25 S1-P-r3 MODE=split FABRIC=on LOADX=1 UL_SCALE=1
+22:50:20 L2-B3-r3 MODE=mono FABRIC=on LOADX=2 UL_SCALE=1
+22:55:14 L2-P-r3 MODE=split FABRIC=on LOADX=2 UL_SCALE=1
+23:00:10 L4u-B3-r3 MODE=mono FABRIC=on LOADX=4 UL_SCALE=30
+23:05:03 L4u-P-r3 MODE=split FABRIC=on LOADX=4 UL_SCALE=30
+23:09:59 L8u-B3-r3 MODE=mono FABRIC=on LOADX=8 UL_SCALE=30
+23:14:54 L8u-P-r3 MODE=split FABRIC=on LOADX=8 UL_SCALE=30
+23:19:49 vòng 3: số thư mục 26
+23:19:49 S1-P-r4 MODE=split FABRIC=on LOADX=1 UL_SCALE=1
+23:24:43 S1-B3-r4 MODE=mono FABRIC=on LOADX=1 UL_SCALE=1
+23:29:39 S1-B3nguoi-r4 MODE=mono FABRIC=on LOADX=1 UL_SCALE=1 WARM=0
+23:33:20 L2-P-r4 MODE=split FABRIC=on LOADX=2 UL_SCALE=1
+23:38:16 L2-B3-r4 MODE=mono FABRIC=on LOADX=2 UL_SCALE=1
+23:43:09 L4u-P-r4 MODE=split FABRIC=on LOADX=4 UL_SCALE=30
+23:48:05 L4u-B3-r4 MODE=mono FABRIC=on LOADX=4 UL_SCALE=30
+23:52:59 L8u-P-r4 MODE=split FABRIC=on LOADX=8 UL_SCALE=30
+23:57:54 L8u-B3-r4 MODE=mono FABRIC=on LOADX=8 UL_SCALE=30
+00:02:48 L8u-B3nguoi-r4 MODE=mono FABRIC=on LOADX=8 UL_SCALE=30 WARM=0
+00:06:29 vòng 4: số thư mục 36
+00:06:29 S1-B3-r5 MODE=mono FABRIC=on LOADX=1 UL_SCALE=1
+00:11:23 S1-P-r5 MODE=split FABRIC=on LOADX=1 UL_SCALE=1
+00:16:18 L2-B3-r5 MODE=mono FABRIC=on LOADX=2 UL_SCALE=1
+00:21:12 L2-P-r5 MODE=split FABRIC=on LOADX=2 UL_SCALE=1
+00:26:09 L4u-B3-r5 MODE=mono FABRIC=on LOADX=4 UL_SCALE=30
+00:31:03 L4u-P-r5 MODE=split FABRIC=on LOADX=4 UL_SCALE=30
+00:35:58 L8u-B3-r5 MODE=mono FABRIC=on LOADX=8 UL_SCALE=30
+00:40:52 L8u-P-r5 MODE=split FABRIC=on LOADX=8 UL_SCALE=30
+00:45:48 vòng 5: số thư mục 44
+00:45:48 khôi phục cse-mono cũ
+deployment.apps "regsec" deleted from onem2m namespace
+deployment.apps "subnot" deleted from onem2m namespace
+deployment.apps "dmr" deleted from onem2m namespace
+deployment.apps "dmg" deleted from onem2m namespace
+deployment.apps "misc" deleted from onem2m namespace
+deployment.apps/cse-mono created
+service/regsec patched
+service/regsec-csf patched
+service/subnot patched
+service/subnot-csf patched
+service/dmr patched
+service/dmr-csf patched
+service/dmg patched
+service/dmg-csf patched
+service/misc patched
+service/misc-csf patched
+Waiting for deployment "cse-mono" rollout to finish: 0 of 1 updated replicas are available...
+deployment "cse-mono" successfully rolled out
+fabric2: gỡ hết trên core
+00:45:50 DUNG het

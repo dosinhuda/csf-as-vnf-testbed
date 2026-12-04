@@ -1,0 +1,58 @@
+# Thử nhiều QFI trong một phiên PDU cho bài 3 (Bảng IV): mỗi lớp CSF một hay hai PCC rule, lọc theo cổng TCP phía CSE.
+# flowDescription theo TS 29.214 mô tả chiều xuống; chiều lên là ảnh đối xứng.
+# Lần chạy 02 cho thấy SMF/UPF của OAI chỉ dùng flowInfo đầu của mỗi rule, nên mỗi cổng một rule riêng.
+csf-class0a:           # cổng 30081 -> 5QI 5
+  flowInfos:
+    - flowDescription: permit out 6 from any 30081 to assigned
+      packetFilterUsage: true
+  precedence: 10
+  refQosData:
+    - csf-qos-class0
+
+csf-class0b:           # cổng 30082 -> 5QI 5
+  flowInfos:
+    - flowDescription: permit out 6 from any 30082 to assigned
+      packetFilterUsage: true
+  precedence: 11
+  refQosData:
+    - csf-qos-class0
+
+csf-class1:            # cổng 30085 -> 5QI 8
+  flowInfos:
+    - flowDescription: permit out 6 from any 30085 to assigned
+      packetFilterUsage: true
+  precedence: 12
+  refQosData:
+    - csf-qos-class1
+
+csf-class2:            # cổng 30083 -> 5QI 3 (GBR)
+  flowInfos:
+    - flowDescription: permit out 6 from any 30083 to assigned
+      packetFilterUsage: true
+  precedence: 13
+  refQosData:
+    - csf-qos-class2
+
+csf-class3:            # cổng 30084 -> 5QI 9
+  flowInfos:
+    - flowDescription: permit out 6 from any 30084 to assigned
+      packetFilterUsage: true
+  precedence: 14
+  refQosData:
+    - csf-qos-class3
+
+csf-class3n:           # thông báo CSE gửi tới cổng 9000 của AE -> 5QI 9
+  flowInfos:
+    - flowDescription: permit out 6 from any to assigned 9000
+      packetFilterUsage: true
+  precedence: 15
+  refQosData:
+    - csf-qos-class3
+
+csf-default:           # mọi lưu lượng còn lại
+  flowInfos:
+    - flowDescription: permit out ip from any to any
+      packetFilterUsage: true
+  precedence: 10000
+  refQosData:
+    - csf-qos-default

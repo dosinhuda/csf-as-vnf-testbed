@@ -17,14 +17,14 @@ const INK = '3F3F3F', MAROON = '581B26';
 // Đoạn có gạch đầu dòng theo kiểu của mẫu: cấp 0 "•", cấp 1 "−", cấp 2 "+". Chữ không in đậm (quy tắc viết).
 function para(item, o) {
   const it = typeof item === 'string' ? { t: item, lvl: 0 } : item;
-  const lv = [[228600, -228600, '•', o.sz0 || 2200, 'Arial', 600], [457200, -257175, '−', o.sz1 || 1800, 'Noto Sans Symbols', 300], [685800, -168275, '+', o.sz1 || 1800, 'Noto Sans Symbols', 200]][it.lvl || 0];
+  const lv = [[228600, -228600, '•', o.sz0 || 2200, 'Arial', o.sp0 || 600], [457200, -257175, '−', o.sz1 || 1800, 'Arial', o.sp1 || 300], [685800, -168275, '+', o.sz1 || 1800, 'Arial', o.sp1 || 200]][it.lvl || 0];
   const bu = it.nobullet ? '<a:buNone/>' : `<a:buClr><a:srgbClr val="${INK}"/></a:buClr><a:buSzPts val="${lv[3]}"/><a:buFont typeface="${lv[4]}"/><a:buChar char="${lv[2]}"/>`;
-  return `<a:p><a:pPr indent="${it.nobullet ? 0 : lv[1]}" lvl="${it.lvl || 0}" marL="${it.nobullet ? 0 : lv[0]}" rtl="0" algn="${it.algn || 'l'}"><a:lnSpc><a:spcPct val="95000"/></a:lnSpc><a:spcBef><a:spcPts val="${lv[5]}"/></a:spcBef><a:spcAft><a:spcPts val="0"/></a:spcAft>${bu}</a:pPr>`
+  return `<a:p><a:pPr indent="${it.nobullet ? 0 : lv[1]}" lvl="${it.lvl || 0}" marL="${it.nobullet ? 0 : lv[0]}" rtl="0" algn="${it.algn || 'l'}"><a:lnSpc><a:spcPct val="${o.lnPct || 95000}"/></a:lnSpc><a:spcBef><a:spcPts val="${lv[5]}"/></a:spcBef><a:spcAft><a:spcPts val="0"/></a:spcAft>${bu}</a:pPr>`
     + `<a:r><a:rPr lang="vi-VN" sz="${it.sz || lv[3]}" b="0"><a:solidFill><a:srgbClr val="${it.color || INK}"/></a:solidFill>${FONT}</a:rPr><a:t>${esc(it.t)}</a:t></a:r></a:p>`;
 }
 function textBox(id, b, items, o = {}) {
   return `<p:sp><p:nvSpPr><p:cNvPr id="${id}" name="Text ${id}"/><p:cNvSpPr txBox="1"/><p:nvPr/></p:nvSpPr><p:spPr><a:xfrm><a:off x="${I(b[0])}" y="${I(b[1])}"/><a:ext cx="${I(b[2])}" cy="${I(b[3])}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>`
-    + `<p:txBody><a:bodyPr wrap="square" lIns="0" rIns="0" tIns="45700" bIns="45700" anchor="t"><a:normAutofit/></a:bodyPr><a:lstStyle/>${items.map(x => para(x, o)).join('')}</p:txBody></p:sp>`;
+    + `<p:txBody><a:bodyPr wrap="square" lIns="0" rIns="0" tIns="45700" bIns="45700" anchor="${o.anchor || 't'}"><a:noAutofit/></a:bodyPr><a:lstStyle/>${items.map(x => para(x, o)).join('')}</p:txBody></p:sp>`;
 }
 function picture(id, rid, file, b) {
   const [w, h] = pngSize(file); const s = Math.min(b[2] / w, b[3] / h); const cw = w * s, ch = h * s;
@@ -37,7 +37,7 @@ function table(id, b, rows, colW, o = {}) {
   const sz = o.sz || 1400; const tw = colW.reduce((a, c) => a + c, 0); const cols = colW.map(c => I(b[2] * c / tw));
   const rh = I(o.rowH || 0.42);
   const line = side => `<a:${side} w="6350"><a:solidFill><a:srgbClr val="BFBFBF"/></a:solidFill></a:${side}>`;
-  const cell = (t, head, k, j) => `<a:tc><a:txBody><a:bodyPr/><a:lstStyle/><a:p><a:pPr algn="${j === 0 || head ? 'ctr' : (o.align || 'l')}"/><a:r><a:rPr lang="vi-VN" sz="${sz}" b="${head ? 1 : 0}"><a:solidFill><a:srgbClr val="${head ? 'FFFFFF' : '262626'}"/></a:solidFill>${FONT}</a:rPr><a:t>${esc(t)}</a:t></a:r></a:p></a:txBody>`
+  const cell = (t, head, k, j) => `<a:tc><a:txBody><a:bodyPr/><a:lstStyle/><a:p><a:pPr algn="${head ? 'ctr' : o.justify ? 'just' : j === 0 ? 'ctr' : (o.align || 'l')}"/><a:r><a:rPr lang="vi-VN" sz="${sz}" b="${head ? 1 : 0}"><a:solidFill><a:srgbClr val="${head ? 'FFFFFF' : '262626'}"/></a:solidFill>${FONT}</a:rPr><a:t>${esc(t)}</a:t></a:r></a:p></a:txBody>`
     + `<a:tcPr marL="68580" marR="68580" marT="34290" marB="34290" anchor="ctr">${line('lnL')}${line('lnR')}${line('lnT')}${line('lnB')}<a:solidFill><a:srgbClr val="${head ? MAROON : k % 2 ? 'FFFFFF' : 'F6ECEE'}"/></a:solidFill></a:tcPr></a:tc>`;
   return `<p:graphicFrame><p:nvGraphicFramePr><p:cNvPr id="${id}" name="Table ${id}"/><p:cNvGraphicFramePr><a:graphicFrameLocks noGrp="1"/></p:cNvGraphicFramePr><p:nvPr/></p:nvGraphicFramePr>`
     + `<p:xfrm><a:off x="${I(b[0])}" y="${I(b[1])}"/><a:ext cx="${cols.reduce((a, c) => a + c, 0)}" cy="${rh * rows.length}"/></p:xfrm><a:graphic><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/table">`
@@ -49,16 +49,43 @@ function table(id, b, rows, colW, o = {}) {
   const z = await JSZip.loadAsync(fs.readFileSync(TPL));
   const rd = p => z.file(p).async('string');
   // Trang bìa và trang cảm ơn: thay chữ trong layout và slide, bỏ các khối được chỉ định.
-  const edit = async (p, rep, drop = []) => {
+  const edit = async (p, rep, drop = [], dropRun = []) => {
     let s = await rd(p);
     for (const [a, b] of rep) { if (!s.includes(`<a:t>${a}</a:t>`)) throw new Error(`không thấy "${a}" trong ${p}`); s = s.split(`<a:t>${a}</a:t>`).join(`<a:t>${esc(b)}</a:t>`); }
     for (const d of drop) s = s.replace(/<p:sp>[\s\S]*?<\/p:sp>/g, sp => sp.includes(d) ? '' : sp);
+    // bỏ một dòng (ngắt dòng và đoạn chữ đi sau) trong khối chữ, giữ các dòng còn lại
+    for (const d of dropRun) { const n = s.length; s = s.replace(new RegExp(`<a:br>(?:(?!<a:br>)[\\s\\S])*?</a:br><a:r>(?:(?!<a:r>)[\\s\\S])*?<a:t>${d}</a:t></a:r>`), ''); if (s.length === n) throw new Error(`không bỏ được "${d}" trong ${p}`); }
     z.file(p, s);
   };
+  // Bìa bài giảng (spec.cover.lectureStyle): dòng loại tài liệu (BÀI GIẢNG, LECTURE) cỡ 28, nhích lên để không chạm tên buổi;
+  // chữ đỏ (FF0000, C00000) trên bìa đổi sang xanh đậm 002060 của mẫu.
+  if (spec.cover.lectureStyle) for (const p of ['ppt/slideLayouts/slideLayout1.xml', 'ppt/slides/slide1.xml']) { let s = await rd(p);
+    s = s.replace(/<p:sp>(?:(?!<p:sp>)[\s\S])*?<a:t>TÊN ĐỀ TÀI<\/a:t>[\s\S]*?<\/p:sp>/, sp => sp
+      .replace('<a:off x="-50213" y="2739577"/><a:ext cx="12116703" cy="400110"/>', '<a:off x="-50213" y="2650000"/><a:ext cx="12116703" cy="523220"/>')
+      .replace('sz="2000"', 'sz="2800"'));
+    s = s.replace(/srgbClr val="(FF0000|C00000)"/g, 'srgbClr val="002060"');
+    z.file(p, s); }
   await edit('ppt/slideLayouts/slideLayout1.xml', spec.cover.layoutText);
   await edit('ppt/slides/slide1.xml', spec.cover.slideText, spec.cover.drop || []);
+  // Bìa bài giảng: dòng tên học phần (dòng đầu khối trên cùng) chuyển xuống ngay dưới dòng loại tài liệu (BÀI GIẢNG...);
+  // khối trên cùng chỉ còn tên khoa; giảng viên nhích lên, tên buổi nhích xuống cho cân.
+  if (spec.cover.lectureStyle) {
+    const p = 'ppt/slideLayouts/slideLayout1.xml'; let s = await rd(p); let course = null;
+    s = s.replace(/<a:off x="66338" y="794183"\/>[\s\S]*?<\/p:sp>/, sp => sp.replace(/<a:r>(<a:rPr[\s\S]*?<\/a:rPr>)<a:t>([^<]*)<\/a:t><\/a:r><a:br>[\s\S]*?<\/a:br>/, (m, rp, t) => { course = t; return ''; }));
+    if (course === null) throw new Error('không tách được dòng tên học phần trên bìa');
+    s = s.replace(/<a:off x="-50213" y="2650000"\/><a:ext cx="12116703" cy="523220"\/>([\s\S]*?)<\/a:t><\/a:r>/, (m, mid) => {
+      const rp = mid.match(/<a:rPr[\s\S]*?<\/a:rPr>/)[0];
+      return '<a:off x="-50213" y="2150000"/><a:ext cx="12116703" cy="1046440"/>' + mid + '</a:t></a:r><a:br>' + rp + '</a:br><a:r>' + rp + '<a:t>' + course + '</a:t></a:r>';
+    });
+    z.file(p, s);
+    const q = 'ppt/slides/slide1.xml'; let t = await rd(q);
+    t = t.replace('<a:off x="2251587" y="1882536"/>', '<a:off x="2251587" y="1450000"/>').replace('<a:off x="75297" y="3205580"/>', '<a:off x="75297" y="3350000"/>');
+    // dòng tên buổi (BUỔI n: ...) dùng màu đỏ đậm 581B26 của chân trang
+    t = t.replace(/<a:off x="75297" y="3350000"\/>[\s\S]*?<\/p:sp>/, sp => sp.replace(/srgbClr val="002060"/g, 'srgbClr val="581B26"'));
+    z.file(q, t);
+  }
   await edit('ppt/slideLayouts/slideLayout4.xml', spec.closing.layoutText);
-  await edit('ppt/slides/slide4.xml', spec.closing.slideText);
+  await edit('ppt/slides/slide4.xml', spec.closing.slideText, [], spec.closing.dropRun || []);
 
   // Trang nội dung.
   const base = await rd('ppt/slides/slide3.xml');
@@ -75,7 +102,8 @@ function table(id, b, rows, colW, o = {}) {
         const rid = `rId${rels.length + 1}`; rels.push(`<Relationship Id="${rid}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="../media/${name}"/>`);
         body += picture(id++, rid, blk.image, blk.box);
       }
-      if (blk.table) body += table(id++, blk.box, blk.table, blk.colW, blk);
+      // bài giảng: chữ trong bảng căng đều từ trái, trừ hàng tiêu đề
+      if (blk.table) body += table(id++, blk.box, blk.table, blk.colW, spec.cover.lectureStyle ? Object.assign({}, blk, { justify: true }) : blk);
     }
     let x = head.replace('<a:t>Tên tiêu đề mục</a:t>', `<a:t>${esc(sl.title)}</a:t>`).replace('<a:t>Tên đề tài</a:t>', `<a:t>${esc(spec.footer)}</a:t>`);
     z.file(`ppt/slides/slide${num}.xml`, x + body + tail);

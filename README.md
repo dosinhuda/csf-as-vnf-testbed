@@ -1,6 +1,6 @@
 # CSF-as-VNF testbed
 
-Testbed software, raw data and analysis scripts for the paper "CSF-Aware Network QoS and Containerized Common Service Functions for Multitenant oneM2M over SD-Core" (Do Sinh, Faculty of Information Technology, Dong A University, Da Nang, Vietnam; IEEE Access submission, ver 6.1, 2026). The section "Journal version 6" below describes the code and data behind the results of that version.
+Testbed software, raw data and analysis scripts for the paper "CSF-Aware Network QoS and Containerized Common Service Functions for Multitenant oneM2M over 5G Edge Networks" (Do Sinh, Faculty of Information Technology, Nguyen Tat Thanh University, Ho Chi Minh City, Vietnam; resubmission to IEEE Access, ver 6.4, 2026). The first submission, ver 6.1 to 6.3, had the title "... over SD-Core". The section "Resubmission version 6.4" at the end describes the new series of measurements. The section "Journal version 6" describes the two earlier series, which version 6.4 still uses.
 
 The repository has two parts:
 
@@ -76,7 +76,7 @@ The following files come from other projects and stay under the license of those
 
 ## Citation
 
-D. Sinh, "CSF-Aware Network QoS and Containerized Common Service Functions for Multitenant oneM2M over SD-Core," submitted to IEEE Access, 2026. The citation will be updated when the paper is published.
+D. Sinh, "CSF-Aware Network QoS and Containerized Common Service Functions for Multitenant oneM2M over 5G Edge Networks," submitted to IEEE Access, 2026. The citation will be updated when the paper is published.
 
 ## Journal version (stage 2)
 
@@ -122,3 +122,30 @@ Version 6 of the paper reports two series of testbed runs. The first series (two
 - `sim/aggregate-vong3.js`, `sim/calibrate-vong3.js`, `sim/charts-vong3.js`: aggregation, model calibration on two load levels with extrapolation to 128 tenants, and Figs. 3 to 6. Their outputs are `results/aggregate-vong3.json` and `results/calibration-vong3.json`; figures are in `results/fig-v6/` and `results/fig-v5/`.
 
 To recompute the tables: `tar -xzf data/testbed-vong3.tgz -C results`, then `node sim/aggregate-vong3.js results/testbed-vong3 > results/aggregate-vong3.json` and `node sim/calibrate-vong3.js results/testbed-vong3 results/aggregate-vong3.json`.
+
+## Resubmission version 6.4
+
+Version 6.4 answers the reviews of the first submission with new series of measurements. Each series has its own folder in `experiments/` with the run scripts, the CSE and manifests used in that series, the aggregation script (`tinh-*.py`), and `QUY-TAC.md`. That file holds the rules for including and excluding runs, written before the runs started (in Vietnamese). The raw data of each series is in `data/v64/`, one archive per series, with checksums in `data/v64/SHA256SUMS`. In the raw data, the account name on the lab servers is replaced by `user`.
+
+| Series | Scripts | Data | Section of the paper (S: supplementary material) |
+|---|---|---|---|
+| Controlled repetition of S1, S2, S3, load levels and faults (A, B, C) | `experiments/abc/` | `abc-controlled-repetition.tgz` | V-E (Table VII), V-F (Table IX), V-J, S11 |
+| Reruns of two runs of series A and B that overlapped a package update on the lab server | `experiments/abc-bu/` | `abc-bu-reruns.tgz` | none (series A and B are not reported in the paper) |
+| S1 with 32 and 64 tenants | `experiments/r12/` | `r12-32-64-tenants.tgz` | V-J (Table XIII, Fig. 4) |
+| ACME as the CSE behind the same network rules | `experiments/r13/`, `experiments/r13bu/` | `r13-acme-as-cse.tgz` | V-I, S10 |
+| Bursty arrivals, radio jitter, WAN jitter and loss | `experiments/r21/` | `r21-jitter-loss-bursts.tgz` | V-K (Table XIV), S4 to S6 |
+| Quota reallocation between DMR and SUBNOT | `experiments/r22/` | `r22-quota-controller.tgz` | V-G, S9 |
+| Monolith with a hot standby | `experiments/r24/` | `r24-standby-monolith.tgz` | V-F (Table IX), S8 |
+| Fault in each function under load | `experiments/r26/` | `r26-fault-per-function.tgz` | V-F (Table IX) |
+| Fixed processor conditions (governor, idle states, warm-up) | `experiments/r27/` | `r27-controlled-conditions.tgz` | V-J, S11 |
+| Base station and UEs on a second server | `experiments/r27a/` | `r27a-gnb-second-server.tgz` | V-J, S12 |
+| Three security measurements | `experiments/r28/` | `r28-security.tgz` | IV-H |
+| Two-phase migration (State primitive) | `experiments/sm2/` | `sm2-two-phase-migration.tgz` | V-H (Table XII), S2 |
+| Several QoS flows and S1, S2 on the OpenAirInterface core | `experiments/oai-qfi/` | `oai-qfi-and-s2.tgz`, `oai-s2-fair-queue-off.tgz` | V-B, V-E, S1 |
+| Runs excluded by the rules (no WAN delay, no route) | | `excluded-runs.tgz` | V-H, response to the reviewers |
+
+Two runs of series A and B (A/S1-P-r3 and B/L8u-c-r1) overlapped a package update on the lab server. They were measured again on 4 December 2026 under the same rules; the reruns are in `abc-bu-reruns.tgz`, and the original runs stay unchanged in `results-abc` of `abc-controlled-repetition.tgz`. No number in the paper changes, because series A and B are not reported in it.
+
+To recompute a series, extract its archive and run the aggregation script of the series on the extracted folder, for example `tar -xzf data/v64/r12-32-64-tenants.tgz` and `python3 experiments/r12/tinh-r12.py r12-32-64-tenants/testbed-r12/R results/calibration-vong3.json`. The first lines of each script give its arguments.
+
+`experiments/oai-qfi/` holds our scripts and the PCC rules of the trial on the OpenAirInterface core. The Docker Compose files and the configuration of the core, the RAN simulator and the subscriber database are not included. They are adapted from the OpenAirInterface CN5G federation examples and from UERANSIM, and they stay under the licenses of those projects. `experiments/oai-qfi/GHI-CHEP.md` (in Vietnamese) gives the versions used and the changes.
