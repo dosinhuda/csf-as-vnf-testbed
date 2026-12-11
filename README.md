@@ -1,6 +1,6 @@
 # CSF-as-VNF testbed
 
-Testbed software, raw data and analysis scripts for the paper "CSF-Aware Network QoS and Containerized Common Service Functions for Multitenant oneM2M over 5G Edge Networks" (Do Sinh, Faculty of Information Technology, Nguyen Tat Thanh University, Ho Chi Minh City, Vietnam; resubmission to IEEE Access, ver 6.4, 2026). The first submission, ver 6.1 to 6.3, had the title "... over SD-Core". The section "Resubmission version 6.4" at the end describes the new series of measurements. The section "Journal version 6" describes the two earlier series, which version 6.4 still uses.
+Testbed software, raw data and analysis scripts for the paper "CSF-Aware Network QoS and Containerized Common Service Functions for Multitenant oneM2M over 5G Edge Networks" (Do Sinh, Faculty of Information Technology, Nguyen Tat Thanh University, Ho Chi Minh City, Vietnam; manuscript ver 6.4, 2026, prepared for EAI Endorsed Transactions on Internet of Things). Earlier versions, ver 6.1 to 6.3, had the title "... over SD-Core". The section "Version 6.4" at the end describes the new series of measurements. The section "Journal version 6" describes the two earlier series, which version 6.4 still uses.
 
 The repository has two parts:
 
@@ -76,7 +76,7 @@ The following files come from other projects and stay under the license of those
 
 ## Citation
 
-D. Sinh, "CSF-Aware Network QoS and Containerized Common Service Functions for Multitenant oneM2M over 5G Edge Networks," submitted to IEEE Access, 2026. The citation will be updated when the paper is published.
+D. Sinh, "CSF-Aware Network QoS and Containerized Common Service Functions for Multitenant oneM2M over 5G Edge Networks," submitted to EAI Endorsed Transactions on Internet of Things, 2026. The citation will be updated when the paper is published.
 
 ## Journal version (stage 2)
 
@@ -123,7 +123,7 @@ Version 6 of the paper reports two series of testbed runs. The first series (two
 
 To recompute the tables: `tar -xzf data/testbed-vong3.tgz -C results`, then `node sim/aggregate-vong3.js results/testbed-vong3 > results/aggregate-vong3.json` and `node sim/calibrate-vong3.js results/testbed-vong3 results/aggregate-vong3.json`.
 
-## Resubmission version 6.4
+## Version 6.4
 
 Version 6.4 answers the reviews of the first submission with new series of measurements. Each series has its own folder in `experiments/` with the run scripts, the CSE and manifests used in that series, the aggregation script (`tinh-*.py`), and `QUY-TAC.md`. That file holds the rules for including and excluding runs, written before the runs started (in Vietnamese). The raw data of each series is in `data/v64/`, one archive per series, with checksums in `data/v64/SHA256SUMS`. In the raw data, the account name on the lab servers is replaced by `user`.
 
@@ -142,7 +142,7 @@ Version 6.4 answers the reviews of the first submission with new series of measu
 | Three security measurements | `experiments/r28/` | `r28-security.tgz` | IV-H |
 | Two-phase migration (State primitive) | `experiments/sm2/` | `sm2-two-phase-migration.tgz` | V-H (Table XII), S2 |
 | Several QoS flows and S1, S2 on the OpenAirInterface core | `experiments/oai-qfi/` | `oai-qfi-and-s2.tgz`, `oai-s2-fair-queue-off.tgz` | V-B, V-E, S1 |
-| Runs excluded by the rules (no WAN delay, no route) | | `excluded-runs.tgz` | V-H, response to the reviewers |
+| Runs excluded by the rules (no WAN delay, no route) | | `excluded-runs.tgz` | V-H |
 
 Two runs of series A and B (A/S1-P-r3 and B/L8u-c-r1) overlapped a package update on the lab server. They were measured again on 4 December 2026 under the same rules; the reruns are in `abc-bu-reruns.tgz`, and the original runs stay unchanged in `results-abc` of `abc-controlled-repetition.tgz`. No number in the paper changes, because series A and B are not reported in it.
 
