@@ -1,6 +1,6 @@
 # CSF-as-VNF testbed
 
-Testbed software, raw data and analysis scripts for the paper "CSF-Aware Network QoS and Containerized Common Service Functions for Multitenant oneM2M over 5G Edge Networks" (Do Sinh, Faculty of Information Technology, Nguyen Tat Thanh University, Ho Chi Minh City, Vietnam; manuscript ver 6.4, 2026, prepared for EAI Endorsed Transactions on Internet of Things). Earlier versions, ver 6.1 to 6.3, had the title "... over SD-Core". The section "Version 6.4" at the end describes the new series of measurements. The section "Journal version 6" describes the two earlier series, which version 6.4 still uses.
+Testbed software, raw data and analysis scripts for the paper "CSF-Aware Network QoS and Containerized Common Service Functions for Multitenant oneM2M over 5G Edge Networks" by Do Sinh, Faculty of Information Technology, Nguyen Tat Thanh University, Ho Chi Minh City, Vietnam. Manuscript version 8.0 was submitted to EAI Endorsed Transactions on Internet of Things on 11 December 2026 (submission 17109). Version 8.0 is a shortened form of version 6.4 and uses only data already in this repository; see the section "Version 8.0". Earlier versions, ver 6.1 to 6.3, had the title "... over SD-Core". The section "Version 6.4" at the end describes the new series of measurements. The section "Journal version 6" describes the two earlier series, which version 6.4 still uses.
 
 The repository has two parts:
 
@@ -76,7 +76,7 @@ The following files come from other projects and stay under the license of those
 
 ## Citation
 
-D. Sinh, "CSF-Aware Network QoS and Containerized Common Service Functions for Multitenant oneM2M over 5G Edge Networks," submitted to EAI Endorsed Transactions on Internet of Things, 2026. The citation will be updated when the paper is published.
+D. Sinh, "CSF-Aware Network QoS and Containerized Common Service Functions for Multitenant oneM2M over 5G Edge Networks," submitted to EAI Endorsed Transactions on Internet of Things (submission 17109), Dec. 2026. The citation will be updated when the paper is published.
 
 ## Journal version (stage 2)
 
@@ -149,3 +149,8 @@ Two runs of series A and B (A/S1-P-r3 and B/L8u-c-r1) overlapped a package updat
 To recompute a series, extract its archive and run the aggregation script of the series on the extracted folder, for example `tar -xzf data/v64/r12-32-64-tenants.tgz` and `python3 experiments/r12/tinh-r12.py r12-32-64-tenants/testbed-r12/R results/calibration-vong3.json`. The first lines of each script give its arguments.
 
 `experiments/oai-qfi/` holds our scripts and the PCC rules of the trial on the OpenAirInterface core. The Docker Compose files and the configuration of the core, the RAN simulator and the subscriber database are not included. They are adapted from the OpenAirInterface CN5G federation examples and from UERANSIM, and they stay under the licenses of those projects. `experiments/oai-qfi/GHI-CHEP.md` (in Vietnamese) gives the versions used and the changes.
+
+## Version 8.0
+
+Version 8.0 is the manuscript submitted to EAI Endorsed Transactions on Internet of Things. It cuts version 6.4 to the results of the two-by-two design (B0, B2, B3, P), the fault tests and the processor cost of the split, and drops the supplement. No new measurement was run for it. Every number in version 8.0 comes from the raw data and aggregates described in the sections "Journal version 6" and "Version 6.4".
+
